@@ -1,5 +1,24 @@
 const translations = {
   'pt-BR': {
+    instrumentTitle: "Instrumento",
+    instrumentNames: ["Violino em Dó", "Clarinete soprano em Si♭", "Saxofone alto em Mi♭ (até F♯6)"],
+    instrumentTranspose: "Transposição",
+    instrumentWritten: "Escrita",
+    instrumentSounding: "Som real",
+    instrumentRange: "Faixa",
+    instrumentMicrophone: "Microfone",
+    instrumentOff: "desligado",
+    instrumentSemitones: "semitons",
+    commandDuration: "Duração do comando (semibreve)",
+    commandDurationHint: "Sustentação contínua em milissegundos",
+    commandDecrease: "Diminuir duração do comando",
+    commandIncrease: "Aumentar duração do comando",
+    audioDiagnostic: "Mostrar diagnóstico de áudio",
+    audioDiagnosticText: "Nenhuma amostra recebida\ndesativado",
+    instrumentInfo: "A pauta mostra a tonalidade da rua. A transposição do instrumento é aplicada somente ao som esperado. O microfone reconhece a nota esperada da melodia e os comandos de direção.",
+    instrumentOptions: "Configurações do instrumento",
+    instrumentExplanation: "<p>A primeira vez que for tocar, é necessário escolher a categoria do seu instrumento. \"Violino em Dó\" serve para qualquer instrumento em Dó, inclusive clarinete em Dó, trompete em Dó, flauta transversal etc.</p>\n<p>\"Clarinete soprano em Si bemol\" serve para qualquer instrumento em Si bemol, inclusive trompete em Si bemol, clarone em Si bemol etc.</p>\n<p>\"Saxofone alto em Mi bemol\" serve para qualquer instrumento transpositor em Mi bemol.</p>\n<p>Ao escolher o instrumento, a descrição dos recursos relacionados são dispostos logo abaixo da caixa de seleção.</p>\n<h3>Duração do comando (semibreve)</h3><p>A duração do comando é o tempo de sustentação da nota para que escolha uma direção ao chegar em um cruzamento. 1000 ms é o suficiente, mas opte pelo que for mais adequado à sua velocidade de reprodução das notas da partitura de dois compassos.</p>\n<h3>Mostrar diagnóstico de áudio</h3><p>Essa opção permite ver a captura de áudio e sua frequência, caso seja necessário.</p>",
+
     libraryTitle: "Biblioteca de Melodias",
     librarySubtitle: "Conteúdo para treino musical",
     libraryActive: "BIBLIOTECA ATIVA",
@@ -54,6 +73,25 @@ const translations = {
     helpCopy:'Explore os botões para conhecer o aplicativo. Comece por TREINAR para entender a afinação antes do treino.', pending:'Esta seção do manual será apresentada em uma próxima etapa.', description:'Manual do Corrida Musical: conheça os menus e aprenda a usar o aplicativo.'
   },
   en: {
+    instrumentTitle: "Instrument",
+    instrumentNames: ["Violin in C", "Soprano clarinet in B♭", "Alto saxophone in E♭ (up to F♯6)"],
+    instrumentTranspose: "Transposition",
+    instrumentWritten: "Written",
+    instrumentSounding: "Sounding",
+    instrumentRange: "Range",
+    instrumentMicrophone: "Microphone",
+    instrumentOff: "off",
+    instrumentSemitones: "semitones",
+    commandDuration: "Command duration (whole note)",
+    commandDurationHint: "Continuous sustain in milliseconds",
+    commandDecrease: "Decrease command duration",
+    commandIncrease: "Increase command duration",
+    audioDiagnostic: "Show audio diagnostics",
+    audioDiagnosticText: "No samples received\ndisabled",
+    instrumentInfo: "The staff shows the street’s key. Instrument transposition is applied only to the expected sound. The microphone recognizes the expected melody note and direction commands.",
+    instrumentOptions: "Instrument settings",
+    instrumentExplanation: "<p>The first time you play, you need to choose your instrument category. \"Violin in C\" works for any instrument in C, including C clarinet, C trumpet, concert flute, etc.</p>\n<p>\"Soprano clarinet in B-flat\" works for any instrument in B-flat, including B-flat trumpet, B-flat bass clarinet, etc.</p>\n<p>\"Alto saxophone in E-flat\" works for any transposing instrument in E-flat.</p>\n<p>When you choose the instrument, the related feature descriptions appear just below the selection box.</p>\n<h3>Command duration (whole note)</h3><p>The command duration is how long you sustain a note to choose a direction when you reach an intersection. 1000 ms is enough, but choose the value that best suits your speed when playing the notes in the two-measure score.</p>\n<h3>Show audio diagnostics</h3><p>This option lets you view the audio capture and its frequency when needed.</p>",
+
     libraryTitle: "Melody Library",
     librarySubtitle: "Content for musical training",
     libraryActive: "ACTIVE LIBRARY",
@@ -108,6 +146,25 @@ const translations = {
     helpCopy:'Explore the buttons to learn about the app. Start with TRAIN to understand tuning before your practice session.', pending:'This section of the manual will be introduced in a later stage.', description:'Corrida Musical Manual: explore the menus and learn how to use the app.'
   },
   es: {
+    instrumentTitle: "Instrumento",
+    instrumentNames: ["Violín en Do", "Clarinete soprano en Si♭", "Saxofón alto en Mi♭ (hasta Fa♯6)"],
+    instrumentTranspose: "Transposición",
+    instrumentWritten: "Escritura",
+    instrumentSounding: "Sonido real",
+    instrumentRange: "Rango",
+    instrumentMicrophone: "Micrófono",
+    instrumentOff: "apagado",
+    instrumentSemitones: "semitonos",
+    commandDuration: "Duración del comando (redonda)",
+    commandDurationHint: "Sostenimiento continuo en milisegundos",
+    commandDecrease: "Reducir duración del comando",
+    commandIncrease: "Aumentar duración del comando",
+    audioDiagnostic: "Mostrar diagnóstico de audio",
+    audioDiagnosticText: "No se han recibido muestras\ndesactivado",
+    instrumentInfo: "El pentagrama muestra la tonalidad de la calle. La transposición del instrumento solo se aplica al sonido esperado. El micrófono reconoce la nota esperada de la melodía y los comandos de dirección.",
+    instrumentOptions: "Configuración del instrumento",
+    instrumentExplanation: "<p>La primera vez que vayas a tocar, debes elegir la categoría de tu instrumento. \"Violín en Do\" sirve para cualquier instrumento en Do, incluidos el clarinete en Do, la trompeta en Do, la flauta travesera, etc.</p>\n<p>\"Clarinete soprano en Si bemol\" sirve para cualquier instrumento en Si bemol, incluidos la trompeta en Si bemol, el clarinete bajo en Si bemol, etc.</p>\n<p>\"Saxofón alto en Mi bemol\" sirve para cualquier instrumento transpositor en Mi bemol.</p>\n<p>Al elegir el instrumento, las descripciones de las funciones relacionadas aparecen justo debajo del cuadro de selección.</p>\n<h3>Duración del comando (redonda)</h3><p>La duración del comando es el tiempo que se mantiene la nota para elegir una dirección al llegar a un cruce. 1000 ms es suficiente, pero elige lo que mejor se adapte a tu velocidad al tocar las notas de la partitura de dos compases.</p>\n<h3>Mostrar diagnóstico de audio</h3><p>Esta opción permite ver la captura de audio y su frecuencia cuando sea necesario.</p>",
+
     libraryTitle: "Biblioteca de Melodías",
     librarySubtitle: "Contenido para entrenamiento musical",
     libraryActive: "BIBLIOTECA ACTIVA",
@@ -168,6 +225,14 @@ const info = document.querySelector('#info-dialog');
 const reset = document.querySelector('#reset-dialog');
 const tutorial = document.querySelector('#tutorial-dialog');
 const library = document.querySelector('#library-dialog');
+const instrumentDialog = document.querySelector('#instrument-dialog');
+const instrumentChoice = document.querySelector('#instrument-choice');
+// Profile values match InstrumentProfiles.cpp in the reference app.
+const instrumentProfiles = [
+  { transpose: 0, low: 55, high: 100 },
+  { transpose: -2, low: 52, high: 96 },
+  { transpose: -9, low: 58, high: 90 }
+];
 const tour = document.querySelector('#tour-dialog');
 let tourIndex = 0;
 let activeLanguage = 'pt-BR';
@@ -219,6 +284,17 @@ function renderTour() {
   document.querySelector('#tour-next').textContent = tourIndex === t.tourSteps.length - 1 ? t.tourFinish : t.tourNext;
   document.querySelector('.tour-message').scrollTop = 0;
 }
+function renderInstrument() {
+  const t = translations[activeLanguage];
+  const profile = instrumentProfiles[Number(instrumentChoice.value)];
+  [...instrumentChoice.options].forEach((option, index) => { option.textContent = t.instrumentNames[index]; });
+  const noteName = midi => `${['C','Db','D','Eb','E','F','F#','G','Ab','A','Bb','B'][midi % 12]}${Math.floor(midi / 12) - 1}`;
+  const frequency = midi => (440 * 2 ** ((midi - 69) / 12)).toFixed(1);
+  document.querySelector('#instrument-transpose').textContent = `${profile.transpose} ${t.instrumentSemitones}`;
+  document.querySelector('#instrument-written').textContent = `${noteName(profile.low)}–${noteName(profile.high)}`;
+  document.querySelector('#instrument-sounding').textContent = `${noteName(profile.low + profile.transpose)}–${noteName(profile.high + profile.transpose)}`;
+  document.querySelector('#instrument-range').textContent = `${frequency(profile.low + profile.transpose)}–${frequency(profile.high + profile.transpose)} Hz · A4 = 440 Hz`;
+}
 function setLanguage(code) {
   activeLanguage = Object.hasOwn(translations, code) ? code : 'pt-BR';
   const t = translations[activeLanguage];
@@ -234,6 +310,7 @@ function setLanguage(code) {
   document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t[el.dataset.i18nAria]); });
   [...language.options].forEach((option, index) => { option.textContent = t.languages[index]; });
   renderTutorial(t);
+  renderInstrument();
   renderTour();
   language.value = activeLanguage;
   updateInfo();
@@ -248,6 +325,7 @@ document.querySelectorAll('[data-action]').forEach(button => button.addEventList
   else if (button.dataset.action === 'new') reset.showModal();
   else if (button.dataset.action === 'tutorial') tutorial.showModal();
   else if (button.dataset.action === 'library') library.showModal();
+  else if (button.dataset.action === 'settings') instrumentDialog.showModal();
   else if (button.dataset.action === 'tour') { tourIndex = 0; renderTour(); tour.showModal(); }
   else { infoAction = button.dataset.action; updateInfo(); info.showModal(); }
 }));
@@ -259,4 +337,17 @@ document.querySelector('#tour-previous').addEventListener('click', () => {
 document.querySelector('#tour-next').addEventListener('click', () => {
   if (tourIndex === translations[activeLanguage].tourSteps.length - 1) tour.close();
   else { tourIndex += 1; renderTour(); }
+});
+
+instrumentChoice.addEventListener('change', renderInstrument);
+const commandDuration = document.querySelector('#command-duration');
+function setCommandDuration(value) {
+  const numeric = Number(value);
+  commandDuration.value = Math.min(10000, Math.max(1000, Number.isFinite(numeric) ? numeric : 3000));
+}
+commandDuration.addEventListener('change', () => setCommandDuration(commandDuration.value));
+document.querySelector('#command-decrease').addEventListener('click', () => setCommandDuration(Number(commandDuration.value) - 250));
+document.querySelector('#command-increase').addEventListener('click', () => setCommandDuration(Number(commandDuration.value) + 250));
+document.querySelector('#audio-diagnostic').addEventListener('change', event => {
+  document.querySelector('#audio-diagnostic-details').hidden = !event.target.checked;
 });

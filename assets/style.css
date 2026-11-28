@@ -152,3 +152,58 @@
   .library-copy h2{font-size:1.5rem}
   .library-preview-action{padding:10px 12px}
 }
+
+/* Instrument settings mirror the full reference dialog; no audio capture is performed. */
+#instrument-dialog{overflow:hidden}
+.instrument-layout{height:min(630px,calc(100svh - 42px))}
+.instrument-layout>.instrument-panel{align-items:stretch;min-height:0;overflow:hidden;padding:16px 14px 18px;gap:20px}
+.instrument-header{display:flex;align-items:center;gap:14px;flex-shrink:0;text-align:left;padding:0 2px}
+.instrument-header .book-icon{margin:0;width:50px;height:50px;flex-shrink:0}
+.instrument-header h2{font-size:1.85rem}
+.instrument-header .gold-divider{margin:12px 0 0}
+.instrument-scroll{min-height:0;overflow-y:auto;flex:1;padding-right:5px;scrollbar-gutter:stable;overscroll-behavior:contain;text-align:left;scrollbar-width:thin;scrollbar-color:#718a90 #243c45}
+.instrument-choice-wrap{position:relative;margin-bottom:14px}
+.instrument-choice-wrap>img{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:24px;height:24px;pointer-events:none}
+#instrument-choice{width:100%;min-height:52px;border-radius:11px;background:#253c46 url('./icons/chevron-down-gold.svg') right 12px center/20px no-repeat;color:#fff;padding:13px 38px 13px 48px;font-size:.98rem;text-overflow:ellipsis}
+#instrument-choice option{color:#fff;background:#253c46}
+.instrument-details,.instrument-card{border:1px solid #45606a;border-radius:13px;background:#314b54;padding:10px 13px;margin:0 0 14px}
+.instrument-detail-row{display:grid;grid-template-columns:25px minmax(88px,.9fr) minmax(0,1.3fr);align-items:center;gap:10px;min-height:54px;padding:10px 4px;font-size:.91rem}
+.instrument-detail-row+.instrument-detail-row{border-top:1px solid #45606a}
+.instrument-detail-row>img{width:24px;height:24px}
+.instrument-detail-row dt{color:#f1d69a;font-weight:700;overflow-wrap:anywhere}
+.instrument-detail-row dd{color:#f4f1e9;margin:0;line-height:1.5}
+.instrument-card{padding:16px 14px}
+.instrument-card h3{display:flex;align-items:center;gap:10px;font-size:1rem;line-height:1.4;margin:0;color:#fff}
+.instrument-card h3 img{width:26px;height:26px;flex-shrink:0}
+.duration-card>p{color:#cdd9da;font-size:.88rem;line-height:1.5;margin:12px 0 16px}
+.duration-control{display:flex;width:min(100%,320px);margin:auto;border:1px solid var(--gold);border-radius:11px;background:#253c46;min-height:49px;overflow:hidden}
+.duration-control>button{width:49px;flex-shrink:0;border:1px solid var(--gold);border-radius:10px;background:#384e52;color:#e9ca83;font-size:1.6rem;padding:0;line-height:1}
+.duration-control>button:hover{background:#65716a}
+.duration-control>div{display:flex;align-items:center;justify-content:center;gap:5px;min-width:0;flex:1;color:#f1d69a;font-size:1.05rem;font-weight:700}
+#command-duration{appearance:textfield;-moz-appearance:textfield;width:5.5ch;max-width:65%;text-align:center;border:0;padding:8px 0;background:transparent;color:inherit;font:inherit}
+#command-duration::-webkit-inner-spin-button,#command-duration::-webkit-outer-spin-button{appearance:none;margin:0}
+.diagnostic-card{display:flex;align-items:center;gap:10px;min-height:66px}
+.diagnostic-card>img,.instrument-info>img{width:26px;height:26px;flex-shrink:0}
+.diagnostic-card label{flex:1;font-size:.95rem;font-weight:700;line-height:1.4;cursor:pointer}
+.audio-switch{appearance:none;position:relative;width:52px;height:30px;flex-shrink:0;margin:0;border:1px solid #738389;border-radius:16px;background:#526269;cursor:pointer}
+.audio-switch::after{content:'';position:absolute;top:2px;left:2px;width:24px;height:24px;background:#f4f1e9;border:1px solid #738389;border-radius:50%;transition:transform .15s}
+.audio-switch:checked{background:#285a47;border-color:#86c7a4}
+.audio-switch:checked::after{transform:translateX(22px);border-color:#86c7a4}
+.diagnostic-details{border-radius:10px;background:#253c46;padding:12px;margin:0 0 14px}
+.diagnostic-details p{white-space:pre-line;color:#f4f1e9;font-size:.88rem;line-height:1.6;margin:0}
+.instrument-info{display:flex;align-items:flex-start;gap:11px;margin-bottom:0}
+.instrument-info p{color:#f4f1e9;font-size:.88rem;line-height:1.6;margin:0}
+.instrument-explanation{padding:24px 26px;gap:18px}
+.instrument-explanation h2{font-size:1.7rem;margin:0 0 20px}
+.instrument-copy p{font-size:1rem;line-height:1.8;color:#516268;margin:0 0 20px}
+.instrument-copy h3{font-size:1.05rem;line-height:1.5;margin:27px 0 12px}
+@media(max-width:650px){
+  .instrument-layout{height:min(890px,calc(100svh - 28px))}
+  .instrument-layout>.instrument-panel{flex:0 0 55%;max-height:none;padding:14px;gap:14px}
+  .instrument-header .book-icon{width:42px;height:42px}
+  .instrument-header h2{font-size:1.5rem}
+  .instrument-header .gold-divider{margin-top:9px}
+  .instrument-detail-row{grid-template-columns:23px minmax(82px,.95fr) minmax(0,1.2fr);gap:8px;font-size:.88rem}
+  .instrument-layout>.instrument-explanation{flex:1 1 45%;padding:18px 20px;gap:12px}
+  .instrument-explanation h2{font-size:1.5rem}
+}

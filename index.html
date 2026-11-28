@@ -136,6 +136,26 @@
       </section>
     </div>
   </dialog>
+  <dialog id="instrument-dialog" aria-labelledby="instrument-title">
+    <div class="training-layout instrument-layout">
+      <section class="tuning-panel instrument-panel">
+        <div class="instrument-header"><div class="book-icon" aria-hidden="true"><img src="{{BASE}}/assets/icons/settings-gold.svg" alt=""></div><div><h2 id="instrument-title" data-i18n="instrumentTitle">Instrumento</h2><div class="gold-divider" aria-hidden="true"></div></div></div>
+        <div class="instrument-scroll" tabindex="0" aria-label="Configurações do instrumento" data-i18n-aria="instrumentOptions">
+          <div class="instrument-choice-wrap"><img src="{{BASE}}/assets/icons/instrument-clarinet-gold.svg" alt=""><select id="instrument-choice" aria-label="Instrumento" data-i18n-aria="instrumentTitle"><option value="0">Violino em Dó</option><option value="1" selected>Clarinete soprano em Si♭</option><option value="2">Saxofone alto em Mi♭ (até F♯6)</option></select></div>
+          <dl class="instrument-details"><div class="instrument-detail-row"><img src="{{BASE}}/assets/icons/instrument-transpose-gold.svg" alt=""><dt data-i18n="instrumentTranspose"></dt><dd id="instrument-transpose"></dd></div><div class="instrument-detail-row"><img src="{{BASE}}/assets/icons/instrument-staff-gold.svg" alt=""><dt data-i18n="instrumentWritten"></dt><dd id="instrument-written"></dd></div><div class="instrument-detail-row"><img src="{{BASE}}/assets/icons/instrument-note-gold.svg" alt=""><dt data-i18n="instrumentSounding"></dt><dd id="instrument-sounding"></dd></div><div class="instrument-detail-row"><img src="{{BASE}}/assets/icons/instrument-wave-gold.svg" alt=""><dt data-i18n="instrumentRange"></dt><dd id="instrument-range"></dd></div><div class="instrument-detail-row"><img src="{{BASE}}/assets/icons/instrument-microphone-gold.svg" alt=""><dt data-i18n="instrumentMicrophone"></dt><dd data-i18n="instrumentOff"></dd></div></dl>
+          <div class="instrument-card duration-card"><h3><img src="{{BASE}}/assets/icons/instrument-timer-gold.svg" alt=""><span data-i18n="commandDuration">Duração do comando (semibreve)</span></h3><p id="duration-hint" data-i18n="commandDurationHint">Sustentação contínua em milissegundos</p><div class="duration-control"><button id="command-decrease" type="button" aria-label="Diminuir duração do comando" data-i18n-aria="commandDecrease">−</button><div><input id="command-duration" type="number" min="1000" max="10000" step="250" value="3000" aria-label="Duração do comando (semibreve)" data-i18n-aria="commandDuration" aria-describedby="duration-hint"><span>ms</span></div><button id="command-increase" type="button" aria-label="Aumentar duração do comando" data-i18n-aria="commandIncrease">+</button></div></div>
+          <div class="instrument-card diagnostic-card"><img src="{{BASE}}/assets/icons/instrument-diagnostic-gold.svg" alt=""><label for="audio-diagnostic" data-i18n="audioDiagnostic">Mostrar diagnóstico de áudio</label><input id="audio-diagnostic" class="audio-switch" type="checkbox" role="switch"></div>
+          <div class="diagnostic-details" id="audio-diagnostic-details" hidden><p data-i18n="audioDiagnosticText"></p></div>
+          <div class="instrument-card instrument-info"><img src="{{BASE}}/assets/icons/instrument-info-gold.svg" alt=""><p data-i18n="instrumentInfo"></p></div>
+        </div>
+        <button class="tutorial-close" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+      <section class="explanation instrument-explanation">
+        <div tabindex="0" aria-label="Ajustes" data-i18n-aria="settings"><h2 data-i18n="settings">AJUSTES</h2><div class="instrument-copy" data-i18n-html="instrumentExplanation"></div></div>
+        <button class="close-button" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+    </div>
+  </dialog>
   <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><div class="info-content"><h2 id="info-title"></h2><p id="info-copy"></p><button class="close-button" type="button" data-close data-i18n="close">Fechar</button></div></dialog>
 </body>
 </html>
