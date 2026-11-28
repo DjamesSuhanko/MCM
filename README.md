@@ -39,8 +39,12 @@ DNS do subdomínio: registro CNAME `corridamusical` apontando para `djamessuhank
 
 ## Tela simulada do jogo
 
-`assets/game.css` e `assets/game.js` controlam a janela exibida ao fechar “Vamos afinar”. O botão de casa retorna ao menu inicial. Biblioteca e Configurações abrem as janelas existentes do manual; zoom, arraste do mapa, centralização e reinício funcionam localmente.
+`assets/game.css` e `assets/game.js` controlam a janela exibida ao fechar “Vamos afinar”. O botão de casa retorna ao menu inicial. Biblioteca e Configurações abrem as janelas existentes do manual; zoom, arraste do mapa e centralização funcionam localmente. Reiniciar, Seguir o músico, Partitura e simulador, Notas, Saldo e carteira, Tempo e Bússola abrem suas explicações na área branca, com rolagem independente. Rota abre uma janela instrutiva com origem, destino, números, sugestões locais e botões de seleção no mapa, Cancelar e Confirmar. Os botões de seleção no mapa abrem uma área branca com as instruções de busca, seleção e confirmação; Confirmar não calcula nem altera o percurso.
 
 Os controles têm identificadores `data-game-action` e emitem o evento `mcm:game-action` no documento, com `detail.action`, para receber as próximas funcionalidades. Os elementos também têm `data-tour-target` compatível com os nomes usados pela interface de referência. A seleção dos controles ainda sem janela mostra confirmação breve na tela. Não há motor de navegação, captura de áudio nem movimentação por notas nesta simulação.
 
 O músico e os ícones foram copiados dos assets do aplicativo. A partitura usa a fonte Bravura; sua licença SIL OFL está em `assets/fonts/OFL.txt`.
+
+Os controles da janela Rota emitem `mcm:route-action`, com a ação e os valores dos campos, para a implementação das próximas etapas.
+
+Seguir o músico usa quadrado verde e alvo dourado no estado ativo. Arrastar o mapa desativa o acompanhamento, com quadrado branco e alvo verde; o botão recentraliza e reativa o acompanhamento.
