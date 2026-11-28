@@ -16,11 +16,11 @@ Abra http://localhost:8001. Após editar os arquivos fonte, execute novamente o 
 
 `python3 build.py` gera `dist/`, pronta para hospedagem estática. O build não publica nada. Para endereço de projeto do GitHub Pages, use `BASE_PATH='/nome-do-repositorio' python3 build.py`; em domínio próprio, deixe `BASE_PATH` vazio. Publique o conteúdo de `dist/` quando a publicação for configurada.
 
-O idioma é preservado localmente quando o navegador permite. O diálogo TREINAR é uma demonstração do manual, sem captura de microfone. NOVO TREINO explica a reinicialização do jogo e seus dados apagados/preservados; os botões da simulação apenas fecham o diálogo. TUTORIAL reproduz os cartões do aplicativo e apresenta o guia completo de seis passos, com rolagem independente e tradução nos três idiomas. TOUR apresenta as 40 mensagens em sequência com Anterior, Próximo e Concluir; não controla nem destaca a interface do jogo. BIBLIOTECA reproduz o catálogo Newbie e explica as três escalas menores; Ativar e Excluir são representações visuais dos controles do aplicativo. AJUSTES reproduz InstrumentSettingsDialog.qml: seleção entre os três perfis atualiza transposição, tessituras e frequências; a duração varia de 1000 a 10000 ms em passos de 250; o diagnóstico mostra o estado desligado, sem capturar áudio. Os ajustes da demonstração ficam apenas na memória da página. LOJA MUSICAL contém os dez pacotes ilustrados; os botões mostram as explicações de compra, download, informações, atualização e restauração. Carrinho e download mudam de estado apenas na memória da página, sem pagamentos, acesso à conta ou downloads reais. As outras seções mostram um aviso de conteúdo a desenvolver na próxima etapa.
+O idioma é preservado localmente quando o navegador permite. O diálogo TREINAR é uma demonstração do manual, sem captura de microfone. Fechar ou cancelar a afinação abre a tela simulada do jogo, com mapa sem imóveis, indicadores e partitura. NOVO TREINO explica a reinicialização do jogo e seus dados apagados/preservados; os botões da simulação apenas fecham o diálogo. TUTORIAL reproduz os cartões do aplicativo e apresenta o guia completo de seis passos, com rolagem independente e tradução nos três idiomas. TOUR apresenta as 40 mensagens em sequência com Anterior, Próximo e Concluir; não controla nem destaca a interface do jogo. BIBLIOTECA reproduz o catálogo Newbie e explica as três escalas menores; Ativar e Excluir são representações visuais dos controles do aplicativo. AJUSTES reproduz InstrumentSettingsDialog.qml: seleção entre os três perfis atualiza transposição, tessituras e frequências; a duração varia de 1000 a 10000 ms em passos de 250; o diagnóstico mostra o estado desligado, sem capturar áudio. Os ajustes da demonstração ficam apenas na memória da página. LOJA MUSICAL contém os dez pacotes ilustrados; os botões mostram as explicações de compra, download, informações, atualização e restauração. Carrinho e download mudam de estado apenas na memória da página, sem pagamentos, acesso à conta ou downloads reais. As outras seções mostram um aviso de conteúdo a desenvolver na próxima etapa.
 
 ## Recursos
 
-- Fundo: cópia de `~/Downloads/mcm-bg.svg`.
+- Fundo do site e do mapa: cópia de `~/Downloads/fundo-corrida-musical.svg`.
 - Ícones e logo Musicool: cópias de `~/Documents/SaxyOphone/assets/`.
 - Paleta: `HomeTheme.qml` do Corrida Musical.
 - Musicool: https://play.google.com/store/apps/details?id=com.suhanko.musicool
@@ -35,3 +35,11 @@ Domínio: https://corridamusical.clavesol.com.br
 O workflow `.github/workflows/pages.yml` gera e publica `dist/` a cada push em `main`. Também pode ser executado manualmente em Actions. O build de produção usa `BASE_PATH` vazio porque o domínio próprio serve o site na raiz.
 
 DNS do subdomínio: registro CNAME `corridamusical` apontando para `djamessuhanko.github.io` (sem ponto entre Djames e Suhanko). A configuração de domínio do Pages é feita em Settings → Pages. Após o certificado ficar disponível, habilite Enforce HTTPS nessa tela.
+
+## Tela simulada do jogo
+
+`assets/game.css` e `assets/game.js` controlam a janela exibida ao fechar “Vamos afinar”. O botão de casa retorna ao menu inicial. Biblioteca e Configurações abrem as janelas existentes do manual; zoom, arraste do mapa, centralização e reinício funcionam localmente.
+
+Os controles têm identificadores `data-game-action` e emitem o evento `mcm:game-action` no documento, com `detail.action`, para receber as próximas funcionalidades. Os elementos também têm `data-tour-target` compatível com os nomes usados pela interface de referência. A seleção dos controles ainda sem janela mostra confirmação breve na tela. Não há motor de navegação, captura de áudio nem movimentação por notas nesta simulação.
+
+O músico e os ícones foram copiados dos assets do aplicativo. A partitura usa a fonte Bravura; sua licença SIL OFL está em `assets/fonts/OFL.txt`.

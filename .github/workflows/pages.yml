@@ -24,7 +24,9 @@ jobs:
         with:
           node-version: '22'
       - name: Validar JavaScript
-        run: node --check assets/app.js
+        run: |
+          node --check assets/app.js
+          node --check assets/game.js
       - name: Gerar site estático
         run: python3 build.py
         env:
