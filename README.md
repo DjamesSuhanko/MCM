@@ -20,7 +20,8 @@ O idioma é preservado localmente quando o navegador permite. O diálogo TREINAR
 
 ## Recursos
 
-- Fundo do site e do mapa: cópia de `~/Downloads/fundo-corrida-musical.svg`.
+- Fundo da página de entrada: cópia de `~/Downloads/mcm-bg.svg`.
+- Fundo da tela do jogo: cópia de `~/Downloads/fundo-corrida-musical.svg`.
 - Ícones e logo Musicool: cópias de `~/Documents/SaxyOphone/assets/`.
 - Paleta: `HomeTheme.qml` do Corrida Musical.
 - Musicool: https://play.google.com/store/apps/details?id=com.suhanko.musicool
