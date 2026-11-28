@@ -1,0 +1,37 @@
+# Manual do Corrida Musical
+
+Site estático em HTML, CSS e JavaScript, com português, inglês e espanhol. Sem dependências externas ou servidor de aplicação.
+
+## Prévia local
+
+```sh
+cd ~/Documents/MCM
+python3 build.py
+python3 -m http.server 8001 --bind 127.0.0.1 --directory dist
+```
+
+Abra http://localhost:8001. Após editar os arquivos fonte, execute novamente o build e atualize o navegador.
+
+## Build
+
+`python3 build.py` gera `dist/`, pronta para hospedagem estática. O build não publica nada. Para endereço de projeto do GitHub Pages, use `BASE_PATH='/nome-do-repositorio' python3 build.py`; em domínio próprio, deixe `BASE_PATH` vazio. Publique o conteúdo de `dist/` quando a publicação for configurada.
+
+O idioma é preservado localmente quando o navegador permite. O diálogo TREINAR é uma demonstração do manual, sem captura de microfone. As outras seções mostram um aviso de conteúdo a desenvolver na próxima etapa.
+
+## Recursos
+
+- Fundo: cópia de `~/Downloads/mcm-bg.svg`.
+- Ícones e logo Musicool: cópias de `~/Documents/SaxyOphone/assets/`.
+- Paleta: `HomeTheme.qml` do Corrida Musical.
+- Musicool: https://play.google.com/store/apps/details?id=com.suhanko.musicool
+
+Os projetos de referência foram apenas consultados; o site funciona de forma independente deles.
+
+## Publicação no GitHub Pages
+
+Repositório: https://github.com/DjamesSuhanko/MCM
+Domínio: https://corridamusical.clavesol.com.br
+
+O workflow `.github/workflows/pages.yml` gera e publica `dist/` a cada push em `main`. Também pode ser executado manualmente em Actions. O build de produção usa `BASE_PATH` vazio porque o domínio próprio serve o site na raiz.
+
+DNS do subdomínio: registro CNAME `corridamusical` apontando para `djamessuhanko.github.io` (sem ponto entre Djames e Suhanko). A configuração de domínio do Pages é feita em Settings → Pages. Após o certificado ficar disponível, habilite Enforce HTTPS nessa tela.

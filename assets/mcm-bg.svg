@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <pattern id="subtle-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#e4dfd4" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1920" height="1080" fill="#efeae0"/>
+  <rect width="1920" height="1080" fill="url(#subtle-grid)"/>
+  <!-- Parques e áreas verdes -->
+  <g>
+    <polygon points="-162.7,422.3 -2.0,336.8 36.5,409.2 -124.2,494.7" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="22.7,323.7 161.4,250.0 199.9,322.4 61.2,396.1" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="278.6,804.9 417.2,731.2 474.5,838.9 335.9,912.6" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="989.0,1214.3 1074.6,1168.8 1143.6,1298.6 1058.0,1344.1" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="702.6,409.6 805.9,354.6 863.2,462.3 759.9,517.3" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="721.6,-172.5 882.3,-257.9 920.8,-185.5 760.1,-100.1" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1623.0,1075.4 1783.7,990.0 1822.2,1062.4 1661.5,1147.8" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1674.6,1172.6 1835.3,1087.1 1892.6,1194.8 1731.9,1280.3" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1329.5,76.2 1415.2,30.7 1472.4,138.4 1386.8,184.0" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1470.4,341.1 1556.0,295.6 1613.3,403.3 1527.6,448.8" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1540.8,473.6 1626.4,428.0 1664.9,500.4 1579.3,546.0" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1592.4,570.7 1678.1,525.1 1747.1,654.9 1661.4,700.5" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1785.0,666.5 1945.7,581.1 1984.2,653.5 1823.5,738.9" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1625.3,-81.0 1728.6,-136.0 1785.9,-28.2 1682.6,26.7" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="1836.6,316.3 1939.9,261.4 1978.4,333.8 1875.1,388.7" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+    <polygon points="2022.0,665.0 2125.3,610.1 2194.3,739.9 2091.0,794.8" fill="#e1ebd8" stroke="#d3e0c8" stroke-width="2"/>
+  </g>
+  <!-- Quarteirões detalhados -->
+  <g>
+    <polygon points="-17.2,962.2 68.5,916.6 125.7,1024.4 40.1,1069.9" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="22.8,771.0 183.5,685.6 240.7,793.3 80.0,878.8" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="163.6,1035.9 324.3,950.5 381.6,1058.2 220.9,1143.7" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="-160.4,-20.7 -21.7,-94.4 26.2,-4.3 -112.5,69.4" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="-99.3,94.1 39.3,20.4 96.6,128.1 -42.0,201.8" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="3.0,-107.5 88.6,-153.0 136.5,-63.0 50.9,-17.4" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="237.7,334.0 323.4,288.4 392.4,418.2 306.7,463.8" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="319.9,488.5 405.5,442.9 444.0,515.3 358.4,560.9" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="174.4,-51.4 260.0,-96.9 317.3,10.8 231.7,56.3" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="430.3,429.8 515.9,384.3 554.4,456.7 468.8,502.2" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="481.9,526.9 567.5,481.4 624.8,589.1 539.2,634.6" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="284.8,-110.1 370.4,-155.6 427.7,-47.9 342.0,-2.4" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="540.6,371.1 626.3,325.6 664.8,398.0 579.1,443.5" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="803.5,865.6 889.2,820.0 927.7,892.4 842.0,938.0" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="855.2,962.7 940.8,917.2 1009.8,1046.9 924.2,1092.5" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="937.3,1117.2 1023.0,1071.7 1061.5,1144.1 975.8,1189.6" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="965.5,904.0 1068.8,849.1 1137.9,978.9 1034.6,1033.8" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1099.3,1155.6 1202.6,1100.7 1271.7,1230.5 1168.4,1285.4" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="901.1,473.9 1004.4,419.0 1061.7,526.7 958.4,581.6" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1175.7,990.4 1279.0,935.5 1317.5,1007.9 1214.2,1062.9" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1227.4,1087.6 1330.7,1032.6 1399.7,1162.4 1296.4,1217.4" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1029.1,405.9 1189.8,320.4 1247.1,428.1 1086.4,513.6" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1221.6,767.9 1382.3,682.4 1451.3,812.2 1290.6,897.7" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1540.8,920.9 1701.5,835.5 1770.5,965.3 1609.8,1050.7" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1674.6,725.2 1760.2,679.7 1798.7,752.1 1713.1,797.6" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1808.4,976.8 1894.0,931.3 1932.5,1003.7 1846.9,1049.2" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1580.7,282.4 1741.4,197.0 1798.7,304.7 1638.0,390.2" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1753.3,-149.1 1914.0,-234.6 1971.3,-126.8 1810.6,-41.4" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1894.2,115.8 2054.9,30.3 2112.2,138.0 1951.5,223.5" fill="#e8e2d5" opacity="0.55"/>
+    <polygon points="1964.6,248.2 2125.3,162.8 2163.8,235.2 2003.1,320.6" fill="#e8e2d5" opacity="0.55"/>
+  </g>
+  <!-- Bordas das ruas e avenidas -->
+  <g stroke="#d4cec1" stroke-linecap="round" fill="none">
+    <line x1="-1811.5" y1="354.4" x2="-972.7" y2="-91.6" stroke-width="20"/>
+    <line x1="-1741.1" y1="486.9" x2="1234.4" y2="-1095.2" stroke-width="20"/>
+    <line x1="-1670.7" y1="619.3" x2="2479.2" y2="-1587.2" stroke-width="20"/>
+    <line x1="-1548.6" y1="848.9" x2="2601.2" y2="-1357.6" stroke-width="20"/>
+    <line x1="-1478.2" y1="981.3" x2="2671.6" y2="-1225.2" stroke-width="20"/>
+    <line x1="-1426.6" y1="1078.5" x2="2723.3" y2="-1128.1" stroke-width="20"/>
+    <line x1="-1292.8" y1="1330.1" x2="2857.1" y2="-876.4" stroke-width="20"/>
+    <line x1="-1241.1" y1="1427.2" x2="2908.7" y2="-779.3" stroke-width="20"/>
+    <line x1="-1170.7" y1="1559.7" x2="2979.2" y2="-646.9" stroke-width="20"/>
+    <line x1="-1029.9" y1="1824.5" x2="3120.0" y2="-382.0" stroke-width="20"/>
+    <line x1="-978.2" y1="1921.7" x2="-267.4" y2="1543.7" stroke-width="20"/>
+    <line x1="-896.1" y1="2076.2" x2="3253.8" y2="-130.3" stroke-width="20"/>
+    <line x1="-762.3" y1="2327.8" x2="3387.6" y2="121.3" stroke-width="20"/>
+    <line x1="-710.6" y1="2424.9" x2="1841.1" y2="1068.2" stroke-width="20"/>
+    <line x1="-640.2" y1="2557.4" x2="3509.7" y2="350.9" stroke-width="20"/>
+    <line x1="-508.7" y1="2804.6" x2="3641.1" y2="598.1" stroke-width="20"/>
+    <line x1="-457.1" y1="2901.7" x2="2205.0" y2="1486.3" stroke-width="20"/>
+    <line x1="-405.5" y1="2998.9" x2="3744.4" y2="792.3" stroke-width="20"/>
+    <line x1="-310.1" y1="2699.0" x2="-98.8" y2="3096.3" stroke-width="20"/>
+    <line x1="-1631.6" y1="-52.7" x2="11.5" y2="3037.6" stroke-width="20"/>
+    <line x1="-1485.9" y1="-130.2" x2="157.2" y2="2960.2" stroke-width="20"/>
+    <line x1="-1357.9" y1="-198.2" x2="285.3" y2="2892.1" stroke-width="20"/>
+    <line x1="-1101.8" y1="-334.4" x2="541.3" y2="2755.9" stroke-width="20"/>
+    <line x1="-991.5" y1="-393.1" x2="309.0" y2="2052.7" stroke-width="20"/>
+    <line x1="-414.0" y1="245.6" x2="837.1" y2="2598.7" stroke-width="20"/>
+    <line x1="-695.7" y1="-550.3" x2="947.5" y2="2540.0" stroke-width="20"/>
+    <line x1="-346.9" y1="-735.8" x2="1296.2" y2="2354.5" stroke-width="20"/>
+    <line x1="-236.5" y1="-794.5" x2="808.0" y2="1170.1" stroke-width="20"/>
+    <line x1="573.3" y1="462.5" x2="1517.0" y2="2237.2" stroke-width="20"/>
+    <line x1="-15.8" y1="-911.8" x2="1627.3" y2="2178.5" stroke-width="20"/>
+    <line x1="240.2" y1="-1048.0" x2="1883.4" y2="2042.3" stroke-width="20"/>
+    <line x1="425.7" y1="-1146.6" x2="2068.8" y2="1943.8" stroke-width="20"/>
+    <line x1="611.1" y1="-1245.1" x2="2254.2" y2="1845.2" stroke-width="20"/>
+    <line x1="721.5" y1="-1303.8" x2="2364.6" y2="1786.5" stroke-width="20"/>
+    <line x1="1034.9" y1="-1470.5" x2="2678.0" y2="1619.8" stroke-width="20"/>
+    <line x1="1220.3" y1="-1569.1" x2="2863.5" y2="1521.2" stroke-width="20"/>
+    <line x1="1383.7" y1="-1655.9" x2="3026.8" y2="1434.4" stroke-width="20"/>
+    <line x1="1511.7" y1="-1724.0" x2="3154.8" y2="1366.3" stroke-width="20"/>
+    <line x1="1860.5" y1="-1909.5" x2="3503.6" y2="1180.9" stroke-width="20"/>
+    <line x1="2006.1" y1="-1986.9" x2="3649.3" y2="1103.4" stroke-width="20"/>
+    <line x1="2116.5" y1="-2045.6" x2="3759.7" y2="1044.7" stroke-width="20"/>
+    <line x1="-1893.7" y1="199.9" x2="2256.2" y2="-2006.6" stroke-width="30"/>
+    <line x1="-1609.7" y1="734.1" x2="2540.2" y2="-1472.4" stroke-width="30"/>
+    <line x1="-1374.9" y1="1175.6" x2="2774.9" y2="-1030.9" stroke-width="30"/>
+    <line x1="-1100.3" y1="1692.1" x2="3049.6" y2="-514.4" stroke-width="30"/>
+    <line x1="-844.4" y1="2173.3" x2="3305.4" y2="-33.2" stroke-width="30"/>
+    <line x1="-569.8" y1="2689.8" x2="3580.1" y2="483.3" stroke-width="30"/>
+    <line x1="-344.4" y1="3113.6" x2="3805.4" y2="907.1" stroke-width="30"/>
+    <line x1="-1852.3" y1="64.7" x2="-209.2" y2="3155.0" stroke-width="30"/>
+    <line x1="-1229.9" y1="-266.3" x2="413.3" y2="2824.0" stroke-width="30"/>
+    <line x1="-510.3" y1="-648.9" x2="1132.9" y2="2441.4" stroke-width="30"/>
+    <line x1="112.2" y1="-979.9" x2="1755.4" y2="2110.4" stroke-width="30"/>
+    <line x1="906.9" y1="-1402.4" x2="2550.0" y2="1687.9" stroke-width="30"/>
+    <line x1="1675.0" y1="-1810.9" x2="3318.2" y2="1279.5" stroke-width="30"/>
+    <line x1="-858.7" y1="442.4" x2="2635.2" y2="623.3" stroke-width="30"/>
+    <line x1="-298.8" y1="-421.6" x2="2251.9" y2="1393.4" stroke-width="30"/>
+  </g>
+  <!-- Preenchimento branco das ruas e avenidas -->
+  <g stroke="#ffffff" stroke-linecap="round" fill="none">
+    <line x1="-1811.5" y1="354.4" x2="-972.7" y2="-91.6" stroke-width="15"/>
+    <line x1="-1741.1" y1="486.9" x2="1234.4" y2="-1095.2" stroke-width="15"/>
+    <line x1="-1670.7" y1="619.3" x2="2479.2" y2="-1587.2" stroke-width="15"/>
+    <line x1="-1548.6" y1="848.9" x2="2601.2" y2="-1357.6" stroke-width="15"/>
+    <line x1="-1478.2" y1="981.3" x2="2671.6" y2="-1225.2" stroke-width="15"/>
+    <line x1="-1426.6" y1="1078.5" x2="2723.3" y2="-1128.1" stroke-width="15"/>
+    <line x1="-1292.8" y1="1330.1" x2="2857.1" y2="-876.4" stroke-width="15"/>
+    <line x1="-1241.1" y1="1427.2" x2="2908.7" y2="-779.3" stroke-width="15"/>
+    <line x1="-1170.7" y1="1559.7" x2="2979.2" y2="-646.9" stroke-width="15"/>
+    <line x1="-1029.9" y1="1824.5" x2="3120.0" y2="-382.0" stroke-width="15"/>
+    <line x1="-978.2" y1="1921.7" x2="-267.4" y2="1543.7" stroke-width="15"/>
+    <line x1="-896.1" y1="2076.2" x2="3253.8" y2="-130.3" stroke-width="15"/>
+    <line x1="-762.3" y1="2327.8" x2="3387.6" y2="121.3" stroke-width="15"/>
+    <line x1="-710.6" y1="2424.9" x2="1841.1" y2="1068.2" stroke-width="15"/>
+    <line x1="-640.2" y1="2557.4" x2="3509.7" y2="350.9" stroke-width="15"/>
+    <line x1="-508.7" y1="2804.6" x2="3641.1" y2="598.1" stroke-width="15"/>
+    <line x1="-457.1" y1="2901.7" x2="2205.0" y2="1486.3" stroke-width="15"/>
+    <line x1="-405.5" y1="2998.9" x2="3744.4" y2="792.3" stroke-width="15"/>
+    <line x1="-310.1" y1="2699.0" x2="-98.8" y2="3096.3" stroke-width="15"/>
+    <line x1="-1631.6" y1="-52.7" x2="11.5" y2="3037.6" stroke-width="15"/>
+    <line x1="-1485.9" y1="-130.2" x2="157.2" y2="2960.2" stroke-width="15"/>
+    <line x1="-1357.9" y1="-198.2" x2="285.3" y2="2892.1" stroke-width="15"/>
+    <line x1="-1101.8" y1="-334.4" x2="541.3" y2="2755.9" stroke-width="15"/>
+    <line x1="-991.5" y1="-393.1" x2="309.0" y2="2052.7" stroke-width="15"/>
+    <line x1="-414.0" y1="245.6" x2="837.1" y2="2598.7" stroke-width="15"/>
+    <line x1="-695.7" y1="-550.3" x2="947.5" y2="2540.0" stroke-width="15"/>
+    <line x1="-346.9" y1="-735.8" x2="1296.2" y2="2354.5" stroke-width="15"/>
+    <line x1="-236.5" y1="-794.5" x2="808.0" y2="1170.1" stroke-width="15"/>
+    <line x1="573.3" y1="462.5" x2="1517.0" y2="2237.2" stroke-width="15"/>
+    <line x1="-15.8" y1="-911.8" x2="1627.3" y2="2178.5" stroke-width="15"/>
+    <line x1="240.2" y1="-1048.0" x2="1883.4" y2="2042.3" stroke-width="15"/>
+    <line x1="425.7" y1="-1146.6" x2="2068.8" y2="1943.8" stroke-width="15"/>
+    <line x1="611.1" y1="-1245.1" x2="2254.2" y2="1845.2" stroke-width="15"/>
+    <line x1="721.5" y1="-1303.8" x2="2364.6" y2="1786.5" stroke-width="15"/>
+    <line x1="1034.9" y1="-1470.5" x2="2678.0" y2="1619.8" stroke-width="15"/>
+    <line x1="1220.3" y1="-1569.1" x2="2863.5" y2="1521.2" stroke-width="15"/>
+    <line x1="1383.7" y1="-1655.9" x2="3026.8" y2="1434.4" stroke-width="15"/>
+    <line x1="1511.7" y1="-1724.0" x2="3154.8" y2="1366.3" stroke-width="15"/>
+    <line x1="1860.5" y1="-1909.5" x2="3503.6" y2="1180.9" stroke-width="15"/>
+    <line x1="2006.1" y1="-1986.9" x2="3649.3" y2="1103.4" stroke-width="15"/>
+    <line x1="2116.5" y1="-2045.6" x2="3759.7" y2="1044.7" stroke-width="15"/>
+    <line x1="-1893.7" y1="199.9" x2="2256.2" y2="-2006.6" stroke-width="24"/>
+    <line x1="-1609.7" y1="734.1" x2="2540.2" y2="-1472.4" stroke-width="24"/>
+    <line x1="-1374.9" y1="1175.6" x2="2774.9" y2="-1030.9" stroke-width="24"/>
+    <line x1="-1100.3" y1="1692.1" x2="3049.6" y2="-514.4" stroke-width="24"/>
+    <line x1="-844.4" y1="2173.3" x2="3305.4" y2="-33.2" stroke-width="24"/>
+    <line x1="-569.8" y1="2689.8" x2="3580.1" y2="483.3" stroke-width="24"/>
+    <line x1="-344.4" y1="3113.6" x2="3805.4" y2="907.1" stroke-width="24"/>
+    <line x1="-1852.3" y1="64.7" x2="-209.2" y2="3155.0" stroke-width="24"/>
+    <line x1="-1229.9" y1="-266.3" x2="413.3" y2="2824.0" stroke-width="24"/>
+    <line x1="-510.3" y1="-648.9" x2="1132.9" y2="2441.4" stroke-width="24"/>
+    <line x1="112.2" y1="-979.9" x2="1755.4" y2="2110.4" stroke-width="24"/>
+    <line x1="906.9" y1="-1402.4" x2="2550.0" y2="1687.9" stroke-width="24"/>
+    <line x1="1675.0" y1="-1810.9" x2="3318.2" y2="1279.5" stroke-width="24"/>
+    <line x1="-858.7" y1="442.4" x2="2635.2" y2="623.3" stroke-width="24"/>
+    <line x1="-298.8" y1="-421.6" x2="2251.9" y2="1393.4" stroke-width="24"/>
+  </g>
+  <!-- Rota tracejada sutil do GPS musical -->
+  <path d="M 452.2 1161.1 L 725.9 1015.6 L 603.8 786.0 L 952.6 600.6 L 811.7 335.7 L 1310.6 70.4 L 1259.0 -26.7" fill="none" stroke="#4a90e2" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 14" opacity="0.45"/>
+  <!-- Marcadores de parada (X vermelho do app) -->
+  <g transform="translate(725.9, 1015.6)" opacity="0.78">
+    <ellipse cx="0" cy="0" rx="16" ry="7" fill="none" stroke="#d93829" stroke-width="2.5"/>
+    <line x1="-13" y1="-5" x2="13" y2="5" stroke="#d93829" stroke-width="3" stroke-linecap="round"/>
+    <line x1="13" y1="-5" x2="-13" y2="5" stroke="#d93829" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(952.6, 600.6)" opacity="0.78">
+    <ellipse cx="0" cy="0" rx="16" ry="7" fill="none" stroke="#d93829" stroke-width="2.5"/>
+    <line x1="-13" y1="-5" x2="13" y2="5" stroke="#d93829" stroke-width="3" stroke-linecap="round"/>
+    <line x1="13" y1="-5" x2="-13" y2="5" stroke="#d93829" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1310.6, 70.4)" opacity="0.78">
+    <ellipse cx="0" cy="0" rx="16" ry="7" fill="none" stroke="#d93829" stroke-width="2.5"/>
+    <line x1="-13" y1="-5" x2="13" y2="5" stroke="#d93829" stroke-width="3" stroke-linecap="round"/>
+    <line x1="13" y1="-5" x2="-13" y2="5" stroke="#d93829" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Notas musicais minimalistas -->
+  <g transform="translate(513.0, 732.4)" fill="#7c7467" opacity="0.28">
+    <ellipse cx="0" cy="14" rx="6" ry="4.5" transform="rotate(-20 0 14)"/>
+    <rect x="4" y="-8" width="2.5" height="22"/>
+    <path d="M 4 -8 Q 14 -4 14 4 Q 10 0 4 0 Z"/>
+  </g>
+  <g transform="translate(1243.1, 678.3)" fill="#7c7467" opacity="0.28">
+    <ellipse cx="0" cy="14" rx="6" ry="4.5" transform="rotate(-20 0 14)"/>
+    <rect x="4" y="-8" width="2.5" height="22"/>
+    <path d="M 4 -8 Q 14 -4 14 4 Q 10 0 4 0 Z"/>
+  </g>
+  <g transform="translate(1163.5, 92.0)" fill="#7c7467" opacity="0.28">
+    <ellipse cx="0" cy="14" rx="6" ry="4.5" transform="rotate(-20 0 14)"/>
+    <rect x="4" y="-8" width="2.5" height="22"/>
+    <path d="M 4 -8 Q 14 -4 14 4 Q 10 0 4 0 Z"/>
+  </g>
+  <!-- Rosa dos ventos discreta (canto superior direito) -->
+  <g transform="translate(1825, 95)" opacity="0.72">
+    <circle cx="0" cy="0" r="38" fill="#8f897e"/>
+    <text x="0" y="-22" fill="#f7f4ed" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">N</text>
+    <text x="0" y="30" fill="#f7f4ed" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">S</text>
+    <text x="27" y="4" fill="#f7f4ed" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">L</text>
+    <text x="-27" y="4" fill="#f7f4ed" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">O</text>
+    <g transform="rotate(55)">
+      <polygon points="0,-20 6,0 -6,0" fill="#d93829"/>
+      <polygon points="0,20 6,0 -6,0" fill="#ffffff"/>
+      <circle cx="0" cy="0" r="3" fill="#5c574f"/>
+    </g>
+  </g>
+</svg>

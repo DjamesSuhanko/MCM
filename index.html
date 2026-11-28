@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#294751">
+  <meta name="description" content="Manual do Corrida Musical: conheça os menus e aprenda a usar o aplicativo.">
+  <title>Manual do Corrida Musical</title>
+  <link rel="icon" href="{{BASE}}/assets/icons/home-map.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{BASE}}/assets/style.css">
+  <script type="module" src="{{BASE}}/assets/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <h1 data-i18n="title">Manual do Corrida Musical</h1>
+    <button class="help-button" type="button" data-action="help" data-i18n="help">Como jogar?</button>
+  </header>
+  <main>
+    <nav class="menu-grid" aria-label="Menus do aplicativo" data-i18n-aria="menuLabel">
+      <button class="menu-card" type="button" data-action="train"><img src="{{BASE}}/assets/icons/home-map.svg" alt=""><span data-i18n="train">TREINAR</span></button>
+      <button class="menu-card" type="button" data-action="new"><img src="{{BASE}}/assets/icons/home-map.svg" alt=""><span data-i18n="new">NOVO TREINO</span></button>
+      <button class="menu-card" type="button" data-action="tutorial"><img src="{{BASE}}/assets/icons/home-tutorial.svg" alt=""><span data-i18n="tutorial">TUTORIAL</span></button>
+      <button class="menu-card" type="button" data-action="tour"><img src="{{BASE}}/assets/icons/home-tour.svg" alt=""><span data-i18n="tour">TOUR</span></button>
+      <button class="menu-card" type="button" data-action="library"><img src="{{BASE}}/assets/icons/home-library.svg" alt=""><span data-i18n="library">BIBLIOTECA</span></button>
+      <button class="menu-card" type="button" data-action="settings"><img src="{{BASE}}/assets/icons/home-settings.svg" alt=""><span data-i18n="settings">AJUSTES</span></button>
+      <button class="menu-card" type="button" data-action="share"><img src="{{BASE}}/assets/icons/home-share.svg" alt=""><span data-i18n="share">COMPARTILHAR</span></button>
+      <button class="menu-card" type="button" data-action="apps"><img src="{{BASE}}/assets/icons/home-apps.svg" alt=""><span data-i18n="apps">MEUS APPS</span></button>
+      <button class="menu-card" type="button" data-action="website"><img src="{{BASE}}/assets/icons/home-globe.svg" alt=""><span data-i18n="website">VISITE CLAVESOL</span></button>
+      <button class="menu-card" type="button" data-action="shop"><img src="{{BASE}}/assets/icons/home-shop.svg" alt=""><span data-i18n="shop">LOJA MUSICAL</span></button>
+    </nav>
+    <div class="language-control">
+      <label for="language" data-i18n="language">Idioma</label>
+      <select id="language"><option value="pt-BR">Português (Brasil)</option><option value="en">Inglês</option><option value="es">Espanhol</option></select>
+    </div>
+  </main>
+  <dialog id="training-dialog" aria-labelledby="tuning-title">
+    <div class="training-layout">
+      <section class="tuning-panel">
+        <h2 id="tuning-title" data-i18n="tuning">Vamos afinar</h2>
+        <div class="gold-divider" aria-hidden="true"></div>
+        <p data-i18n="tuningPrompt">Primeiro, vamos afinar. Toque o Lá de afinação (440 Hz).</p>
+        <div class="ear-orbit" aria-hidden="true"><span>👂</span></div>
+        <strong class="frequency">440 Hz</strong>
+        <button class="tuning-cancel" type="button" data-close data-i18n="cancelTuning">Cancelar afinação</button>
+        <div class="musicool-wrap"><a class="musicool-card" href="https://play.google.com/store/apps/details?id=com.suhanko.musicool" target="_blank" rel="noopener noreferrer"><img src="{{BASE}}/assets/musicool-logo.webp" alt="Musicool" width="72" height="72"><span data-i18n="musicoolPromo">O melhor afinador é o Musicool. Grátis!</span></a></div>
+      </section>
+      <section class="explanation">
+        <div><p class="eyebrow" data-i18n="train">TREINAR</p><h2 data-i18n="beforeTraining">Antes de começar</h2><p class="explanation-copy" data-i18n="explanation">Ao clicar em treinar, o aplicativo solicita a afinação do instrumento para que o reconhecimento das notas sejam mais precisas. Se quiser praticidade na afinação, use o Musicool, que também é gratuito.</p><a class="store-link" href="https://play.google.com/store/apps/details?id=com.suhanko.musicool" target="_blank" rel="noopener noreferrer" data-i18n="store">Musicool na Google Play</a></div>
+        <button class="close-button" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+    </div>
+  </dialog>
+  <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><div class="info-content"><h2 id="info-title"></h2><p id="info-copy"></p><button class="close-button" type="button" data-close data-i18n="close">Fechar</button></div></dialog>
+</body>
+</html>
