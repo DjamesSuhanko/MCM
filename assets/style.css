@@ -26,3 +26,15 @@
   .reset-panel .reset-warning{font-size:.9rem;line-height:1.5;margin:12px 0 16px;padding:12px;flex-shrink:0}
   .reset-actions{flex-shrink:0}
 }
+
+/* Match the reference: the app panel determines the window height, not the manual text. */
+.reset-panel{justify-content:flex-start}
+@media(min-width:651px){
+  .reset-layout{position:relative;display:block;height:auto;padding-right:50%}
+  .reset-layout>.reset-panel{padding:18px 16px 20px;max-height:calc(100svh - 42px)}
+  .reset-layout>.reset-explanation{position:absolute;inset:0 0 0 50%;padding:22px 26px;gap:18px}
+  .reset-panel .warning-icon{flex-shrink:0;margin-bottom:16px}
+  .reset-panel .gold-divider{flex-shrink:0;margin-top:16px;margin-bottom:8px}
+  .reset-panel .reset-warning{flex-shrink:0;margin:22px 0 28px}
+  .reset-panel .reset-actions{flex-shrink:0}
+}
