@@ -16,7 +16,7 @@ Abra http://localhost:8001. Após editar os arquivos fonte, execute novamente o 
 
 `python3 build.py` gera `dist/`, pronta para hospedagem estática. O build não publica nada. Para endereço de projeto do GitHub Pages, use `BASE_PATH='/nome-do-repositorio' python3 build.py`; em domínio próprio, deixe `BASE_PATH` vazio. Publique o conteúdo de `dist/` quando a publicação for configurada.
 
-O idioma é preservado localmente quando o navegador permite. O diálogo TREINAR é uma demonstração do manual, sem captura de microfone. NOVO TREINO explica a reinicialização do jogo e seus dados apagados/preservados; os botões da simulação apenas fecham o diálogo. TUTORIAL reproduz os cartões do aplicativo e apresenta o guia completo de seis passos, com rolagem independente e tradução nos três idiomas. TOUR apresenta as 40 mensagens em sequência com Anterior, Próximo e Concluir; não controla nem destaca a interface do jogo. As outras seções mostram um aviso de conteúdo a desenvolver na próxima etapa.
+O idioma é preservado localmente quando o navegador permite. O diálogo TREINAR é uma demonstração do manual, sem captura de microfone. NOVO TREINO explica a reinicialização do jogo e seus dados apagados/preservados; os botões da simulação apenas fecham o diálogo. TUTORIAL reproduz os cartões do aplicativo e apresenta o guia completo de seis passos, com rolagem independente e tradução nos três idiomas. TOUR apresenta as 40 mensagens em sequência com Anterior, Próximo e Concluir; não controla nem destaca a interface do jogo. BIBLIOTECA reproduz o catálogo Newbie e explica as três escalas menores; Ativar e Excluir são representações visuais dos controles do aplicativo. As outras seções mostram um aviso de conteúdo a desenvolver na próxima etapa.
 
 ## Recursos
 

@@ -1,5 +1,23 @@
 const translations = {
   'pt-BR': {
+    libraryTitle: "Biblioteca de Melodias",
+    librarySubtitle: "Conteúdo para treino musical",
+    libraryActive: "BIBLIOTECA ATIVA",
+    librarySelected: "Newbie - Harmônica",
+    libraryInstalled: "3 pacotes instalados · Disponíveis offline",
+    libraryCatalog: "Catálogo de bibliotecas",
+    libraryVariations: "3 variações",
+    libraryNatural: "Natural",
+    libraryMelodic: "Melódica",
+    libraryHarmonic: "Harmônica",
+    libraryKeys: "24 tonalidades · 12 maiores + 12 menores",
+    libraryActivate: "Ativar",
+    libraryDelete: "Excluir",
+    libraryInUse: "Em uso",
+    libraryCatalogLabel: "Catálogo de bibliotecas do aplicativo",
+    libraryDetailsLabel: "Sobre as bibliotecas de melodias",
+    libraryExplanation: "<p>As bibliotecas de melodias são utilizadas nas partituras de ruas. No pacote <strong>Newbie</strong> existem 3 variações:</p>\n<p>Cada pacote contém 12 escalas maiores e suas respectivas menores, sendo:</p>\n<p><strong>Escala menor natural:</strong> Usa <strong>6ª menor</strong> e <strong>7ª menor</strong> (fórmula: <em>1 – 2 – ♭3 – 4 – 5 – ♭6 – ♭7</em>). Em <strong>Lá menor (Am)</strong>, as notas são: <strong>Lá – Si – Dó – Ré – Mi – Fá – Sol</strong>. Tem sonoridade mais introspectiva e suave.</p>\n<p><strong>Escala menor harmônica:</strong> Eleva o <strong>7º grau</strong> em meio tom em relação à natural, ficando com <strong>6ª menor</strong> e <strong>7ª maior</strong> (fórmula: <em>1 – 2 – ♭3 – 4 – 5 – ♭6 – 7</em>). Em <strong>Lá menor</strong>, fica: <strong>Lá – Si – Dó – Ré – Mi – Fá – Sol♯</strong>. Cria tensão forte rumo à tônica e um toque mais dramático ou oriental.</p>\n<p><strong>Escala menor melódica:</strong> Eleva o <strong>6º e o 7º graus</strong> em meio tom na subida, ficando com <strong>6ª maior</strong> e <strong>7ª maior</strong> (fórmula ascendente: <em>1 – 2 – ♭3 – 4 – 5 – 6 – 7</em>). Em <strong>Lá menor</strong>, na subida, fica: <strong>Lá – Si – Dó – Ré – Mi – Fá♯ – Sol♯</strong>. Na música clássica tradicional, costuma descer como a menor natural; no <strong>jazz</strong> e na música contemporânea, é muito usada tanto na subida quanto na descida para evitar o salto de 1 tom e meio entre a 6ª menor e a 7ª maior.</p>\n<p>Você pode trocar a qualquer momento através do menu Downloads da tela do jogo. Experimente as variações e veja a que te agrada mais.</p>",
+
     tourTitle: "Tour",
     tourExplanation: "O Tour mostrará toda a interface e suas funcionalidades de forma guiada. Aqui no site você lê mais detalhes, mas não tem a experiência interativa com os elementos visuais. É fundamental passear pelo Tour usando o Corrida Musical.",
     tourOf: "de",
@@ -36,6 +54,24 @@ const translations = {
     helpCopy:'Explore os botões para conhecer o aplicativo. Comece por TREINAR para entender a afinação antes do treino.', pending:'Esta seção do manual será apresentada em uma próxima etapa.', description:'Manual do Corrida Musical: conheça os menus e aprenda a usar o aplicativo.'
   },
   en: {
+    libraryTitle: "Melody Library",
+    librarySubtitle: "Content for musical training",
+    libraryActive: "ACTIVE LIBRARY",
+    librarySelected: "Newbie - Harmonic",
+    libraryInstalled: "3 packs installed · Available offline",
+    libraryCatalog: "Library catalog",
+    libraryVariations: "3 variations",
+    libraryNatural: "Natural",
+    libraryMelodic: "Melodic",
+    libraryHarmonic: "Harmonic",
+    libraryKeys: "24 keys · 12 major + 12 minor",
+    libraryActivate: "Activate",
+    libraryDelete: "Delete",
+    libraryInUse: "In use",
+    libraryCatalogLabel: "App library catalog",
+    libraryDetailsLabel: "About melody libraries",
+    libraryExplanation: "<p>Melody libraries are used in the street scores. The <strong>Newbie</strong> pack has 3 variations:</p>\n<p>Each pack contains 12 major scales and their relative minor scales, as follows:</p>\n<p><strong>Natural minor scale:</strong> Uses a <strong>minor 6th</strong> and a <strong>minor 7th</strong> (formula: <em>1 – 2 – ♭3 – 4 – 5 – ♭6 – ♭7</em>). In <strong>A minor (Am)</strong>, the notes are: <strong>A – B – C – D – E – F – G</strong>. It has a more introspective, gentle sound.</p>\n<p><strong>Harmonic minor scale:</strong> Raises the <strong>7th degree</strong> by a semitone relative to natural minor, resulting in a <strong>minor 6th</strong> and a <strong>major 7th</strong> (formula: <em>1 – 2 – ♭3 – 4 – 5 – ♭6 – 7</em>). In <strong>A minor</strong>, the notes are: <strong>A – B – C – D – E – F – G♯</strong>. It creates strong tension toward the tonic and a more dramatic or Eastern flavor.</p>\n<p><strong>Melodic minor scale:</strong> Raises the <strong>6th and 7th degrees</strong> by a semitone when ascending, resulting in a <strong>major 6th</strong> and a <strong>major 7th</strong> (ascending formula: <em>1 – 2 – ♭3 – 4 – 5 – 6 – 7</em>). In <strong>A minor</strong>, ascending, the notes are: <strong>A – B – C – D – E – F♯ – G♯</strong>. In traditional classical music, it usually descends as natural minor; in <strong>jazz</strong> and contemporary music, it is widely used both ascending and descending to avoid the one-and-a-half-tone leap between the minor 6th and major 7th.</p>\n<p>You can switch at any time through the Downloads menu on the game screen. Try the variations and see which one you like best.</p>",
+
     tourTitle: "Tour",
     tourExplanation: "The Tour will guide you through the entire interface and its features. Here on the website you can read more details, but you do not get the interactive experience with the visual elements. It is essential to take the Tour in Corrida Musical.",
     tourOf: "of",
@@ -72,6 +108,24 @@ const translations = {
     helpCopy:'Explore the buttons to learn about the app. Start with TRAIN to understand tuning before your practice session.', pending:'This section of the manual will be introduced in a later stage.', description:'Corrida Musical Manual: explore the menus and learn how to use the app.'
   },
   es: {
+    libraryTitle: "Biblioteca de Melodías",
+    librarySubtitle: "Contenido para entrenamiento musical",
+    libraryActive: "BIBLIOTECA ACTIVA",
+    librarySelected: "Newbie - Armónica",
+    libraryInstalled: "3 paquetes instalados · Disponibles sin conexión",
+    libraryCatalog: "Catálogo de bibliotecas",
+    libraryVariations: "3 variaciones",
+    libraryNatural: "Natural",
+    libraryMelodic: "Melódica",
+    libraryHarmonic: "Armónica",
+    libraryKeys: "24 tonalidades · 12 mayores + 12 menores",
+    libraryActivate: "Activar",
+    libraryDelete: "Eliminar",
+    libraryInUse: "En uso",
+    libraryCatalogLabel: "Catálogo de bibliotecas de la aplicación",
+    libraryDetailsLabel: "Sobre las bibliotecas de melodías",
+    libraryExplanation: "<p>Las bibliotecas de melodías se utilizan en las partituras de las calles. El paquete <strong>Newbie</strong> tiene 3 variaciones:</p>\n<p>Cada paquete contiene 12 escalas mayores y sus respectivas menores relativas, que son:</p>\n<p><strong>Escala menor natural:</strong> Usa <strong>6ª menor</strong> y <strong>7ª menor</strong> (fórmula: <em>1 – 2 – ♭3 – 4 – 5 – ♭6 – ♭7</em>). En <strong>La menor (Am)</strong>, las notas son: <strong>La – Si – Do – Re – Mi – Fa – Sol</strong>. Tiene una sonoridad más introspectiva y suave.</p>\n<p><strong>Escala menor armónica:</strong> Eleva el <strong>7º grado</strong> un semitono respecto a la natural, quedando con <strong>6ª menor</strong> y <strong>7ª mayor</strong> (fórmula: <em>1 – 2 – ♭3 – 4 – 5 – ♭6 – 7</em>). En <strong>La menor</strong>, queda: <strong>La – Si – Do – Re – Mi – Fa – Sol♯</strong>. Crea una fuerte tensión hacia la tónica y un toque más dramático u oriental.</p>\n<p><strong>Escala menor melódica:</strong> Eleva el <strong>6º y el 7º grados</strong> un semitono al ascender, quedando con <strong>6ª mayor</strong> y <strong>7ª mayor</strong> (fórmula ascendente: <em>1 – 2 – ♭3 – 4 – 5 – 6 – 7</em>). En <strong>La menor</strong>, al ascender, queda: <strong>La – Si – Do – Re – Mi – Fa♯ – Sol♯</strong>. En la música clásica tradicional, suele descender como la menor natural; en el <strong>jazz</strong> y la música contemporánea, se utiliza mucho tanto al ascender como al descender para evitar el salto de un tono y medio entre la 6ª menor y la 7ª mayor.</p>\n<p>Puedes cambiar en cualquier momento desde el menú Descargas de la pantalla del juego. Prueba las variaciones y descubre cuál te gusta más.</p>",
+
     tourTitle: "Recorrido",
     tourExplanation: "El recorrido te mostrará toda la interfaz y sus funciones de forma guiada. Aquí en el sitio puedes leer más detalles, pero no tendrás la experiencia interactiva con los elementos visuales. Es fundamental hacer el recorrido en Corrida Musical.",
     tourOf: "de",
@@ -113,6 +167,7 @@ const training = document.querySelector('#training-dialog');
 const info = document.querySelector('#info-dialog');
 const reset = document.querySelector('#reset-dialog');
 const tutorial = document.querySelector('#tutorial-dialog');
+const library = document.querySelector('#library-dialog');
 const tour = document.querySelector('#tour-dialog');
 let tourIndex = 0;
 let activeLanguage = 'pt-BR';
@@ -192,6 +247,7 @@ document.querySelectorAll('[data-action]').forEach(button => button.addEventList
   if (button.dataset.action === 'train') training.showModal();
   else if (button.dataset.action === 'new') reset.showModal();
   else if (button.dataset.action === 'tutorial') tutorial.showModal();
+  else if (button.dataset.action === 'library') library.showModal();
   else if (button.dataset.action === 'tour') { tourIndex = 0; renderTour(); tour.showModal(); }
   else { infoAction = button.dataset.action; updateInfo(); info.showModal(); }
 }));

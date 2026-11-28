@@ -114,6 +114,28 @@
       </section>
     </div>
   </dialog>
+  <dialog id="library-dialog" aria-labelledby="library-title">
+    <div class="training-layout library-layout">
+      <section class="tuning-panel library-panel">
+        <div class="library-header">
+          <div class="book-icon" aria-hidden="true"><img src="{{BASE}}/assets/icons/library-book.svg" alt=""></div>
+          <h2 id="library-title" data-i18n="libraryTitle">Biblioteca de Melodias</h2>
+          <p data-i18n="librarySubtitle">Conteúdo para treino musical</p>
+          <div class="gold-divider" aria-hidden="true"></div>
+        </div>
+        <div class="library-scroll" tabindex="0" aria-label="Catálogo de bibliotecas do aplicativo" data-i18n-aria="libraryCatalogLabel">
+          <div class="library-active-card"><div><span data-i18n="libraryActive">BIBLIOTECA ATIVA</span><img src="{{BASE}}/assets/icons/library-active.svg" alt=""></div><strong data-i18n="librarySelected">Newbie - Harmônica</strong><p data-i18n="libraryInstalled"></p></div>
+          <div class="library-catalog-heading"><h3 data-i18n="libraryCatalog">Catálogo de bibliotecas</h3></div>
+          <details class="library-group" open><summary><span class="collection-icon"><img src="{{BASE}}/assets/icons/library-collection.svg" alt=""></span><span><strong>Newbie</strong><small data-i18n="libraryVariations">3 variações</small></span><img class="library-chevron" src="{{BASE}}/assets/icons/library-chevron.svg" alt=""></summary><div class="library-variants"><article class="library-variant"><h3 data-i18n="libraryNatural"></h3><p data-i18n="libraryKeys"></p><div class="library-preview-actions"><span class="library-preview-action"><img src="{{BASE}}/assets/icons/library-active.svg" alt=""><span data-i18n="libraryActivate">Ativar</span></span><span class="library-preview-action library-preview-delete"><img src="{{BASE}}/assets/icons/library-delete.svg" alt=""><span data-i18n="libraryDelete">Excluir</span></span></div></article><article class="library-variant"><h3 data-i18n="libraryMelodic"></h3><p data-i18n="libraryKeys"></p><div class="library-preview-actions"><span class="library-preview-action"><img src="{{BASE}}/assets/icons/library-active.svg" alt=""><span data-i18n="libraryActivate">Ativar</span></span><span class="library-preview-action library-preview-delete"><img src="{{BASE}}/assets/icons/library-delete.svg" alt=""><span data-i18n="libraryDelete">Excluir</span></span></div></article><article class="library-variant is-active"><h3 data-i18n="libraryHarmonic"></h3><p data-i18n="libraryKeys"></p><span class="library-in-use"><img src="{{BASE}}/assets/icons/library-active.svg" alt=""><span data-i18n="libraryInUse">Em uso</span></span></article></div></details>
+        </div>
+        <button class="tutorial-close" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+      <section class="explanation library-explanation">
+        <div class="library-copy" tabindex="0" aria-label="Sobre as bibliotecas de melodias" data-i18n-aria="libraryDetailsLabel"><h2 data-i18n="libraryTitle">Biblioteca de Melodias</h2><div data-i18n-html="libraryExplanation"></div></div>
+        <button class="close-button" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+    </div>
+  </dialog>
   <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><div class="info-content"><h2 id="info-title"></h2><p id="info-copy"></p><button class="close-button" type="button" data-close data-i18n="close">Fechar</button></div></dialog>
 </body>
 </html>
