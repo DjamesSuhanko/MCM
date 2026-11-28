@@ -207,3 +207,6 @@
   .instrument-layout>.instrument-explanation{flex:1 1 45%;padding:18px 20px;gap:12px}
   .instrument-explanation h2{font-size:1.5rem}
 }
+
+.menu-card[href]{text-decoration:none}#info-app-link{overflow-wrap:anywhere;line-height:1.6;margin:0 0 24px;font-size:.95rem}#info-app-link:not([hidden]){display:block}
+#info-app-link[hidden]{display:none}

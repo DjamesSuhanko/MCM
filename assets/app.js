@@ -1,5 +1,7 @@
 const translations = {
   'pt-BR': {
+    shareCopy: "Compartilhe o link do Corrida Musical com os amigos.",
+    appsCopy: "Conheça os outros apps de Djames Suhanko",
     instrumentTitle: "Instrumento",
     instrumentNames: ["Violino em Dó", "Clarinete soprano em Si♭", "Saxofone alto em Mi♭ (até F♯6)"],
     instrumentTranspose: "Transposição",
@@ -73,6 +75,8 @@ const translations = {
     helpCopy:'Explore os botões para conhecer o aplicativo. Comece por TREINAR para entender a afinação antes do treino.', pending:'Esta seção do manual será apresentada em uma próxima etapa.', description:'Manual do Corrida Musical: conheça os menus e aprenda a usar o aplicativo.'
   },
   en: {
+    shareCopy: "Share the Corrida Musical link with your friends.",
+    appsCopy: "Discover the other apps by Djames Suhanko",
     instrumentTitle: "Instrument",
     instrumentNames: ["Violin in C", "Soprano clarinet in B♭", "Alto saxophone in E♭ (up to F♯6)"],
     instrumentTranspose: "Transposition",
@@ -146,6 +150,8 @@ const translations = {
     helpCopy:'Explore the buttons to learn about the app. Start with TRAIN to understand tuning before your practice session.', pending:'This section of the manual will be introduced in a later stage.', description:'Corrida Musical Manual: explore the menus and learn how to use the app.'
   },
   es: {
+    shareCopy: "Comparte el enlace de Corrida Musical con tus amigos.",
+    appsCopy: "Conoce las otras apps de Djames Suhanko",
     instrumentTitle: "Instrumento",
     instrumentNames: ["Violín en Do", "Clarinete soprano en Si♭", "Saxofón alto en Mi♭ (hasta Fa♯6)"],
     instrumentTranspose: "Transposición",
@@ -240,7 +246,9 @@ let infoAction = 'help';
 function updateInfo() {
   const t = translations[activeLanguage];
   document.querySelector('#info-title').textContent = t[infoAction];
-  document.querySelector('#info-copy').textContent = infoAction === 'help' ? t.helpCopy : t.pending;
+  const copy = { help: t.helpCopy, share: t.shareCopy, apps: t.appsCopy };
+  document.querySelector('#info-copy').textContent = copy[infoAction] ?? t.pending;
+  document.querySelector('#info-app-link').hidden = infoAction !== 'apps';
 }
 function renderTutorial(t) {
   const details = t.tutorialSteps.map(([title, paragraphs], index) => {
