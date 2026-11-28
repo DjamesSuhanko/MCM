@@ -200,6 +200,19 @@
       <div class="route-footer"><button class="route-action" type="button" data-route-action="cancel" data-game-i18n="routeCancel">Cancelar</button><button id="route-confirm" class="route-action primary" type="button" data-route-action="confirm" data-game-i18n="routeConfirm">Confirmar</button></div>
     </div><section class="explanation route-explanation" hidden><div><h2 id="route-explanation-title" tabindex="-1"></h2><p id="route-explanation-copy"></p></div><button class="close-button" type="button" data-route-explanation-close data-game-i18n="gameClose">Fechar</button></section></div>
   </dialog>
+  <dialog id="ubeer-dialog" aria-labelledby="ubeer-title">
+    <div class="ubeer-stage"><div class="ubeer-window">
+      <div class="ubeer-header"><div class="book-icon" aria-hidden="true"><img src="{{BASE}}/assets/icons/ubeer.svg" alt=""></div><div><h2 id="ubeer-title" data-game-i18n="gameUbeer">Ubeer</h2><p data-game-i18n="ubeerSubtitle">Sua carona pela cidade musical</p><div class="gold-divider" aria-hidden="true"></div></div></div>
+      <div class="ubeer-scroll">
+        <div class="ubeer-trip-card"><div class="ubeer-departure"><p data-game-i18n="ubeerDeparture">PARTIDA · sua posição atual</p><strong data-game-i18n="ubeerDepartureStreet">R das Giestas</strong></div>
+          <div class="ubeer-destination"><h3 data-game-i18n="ubeerWhere">Para onde vamos?</h3><input id="ubeer-destination-street" type="text" autocomplete="off" data-game-label="ubeerDestinationStreet" data-game-placeholder="ubeerDestinationPlaceholder"><p id="ubeer-search-status" class="route-search-status" role="status" hidden></p><div id="ubeer-suggestions" class="route-suggestions" role="group" data-game-label="routeSuggestions" hidden></div><div class="ubeer-number-row"><input id="ubeer-destination-number" type="number" min="1" max="999999" step="1" inputmode="numeric" data-game-label="ubeerDestinationNumber" data-game-placeholder="routeNumberPlaceholder"><button id="ubeer-estimate" class="route-action" type="button" data-ubeer-action="estimate" data-game-i18n="ubeerEstimate">Estimar corrida</button></div><button class="route-action" type="button" data-ubeer-action="destination-map" data-game-i18n="routeDestinationMap">Selecionar destino no mapa</button></div>
+        </div>
+        <div class="ubeer-estimate-card"><div class="ubeer-service"><div class="ubeer-car-frame"><img src="{{BASE}}/assets/ubeer-car.svg" alt="" width="70" height="70"></div><div><h3 data-game-i18n="ubeerRide">Ubeer • passeio</h3><p data-game-i18n="ubeerPrice">$1 por quadra</p></div></div><p class="ubeer-balance" data-game-i18n="ubeerBalance">Saldo: $0</p></div>
+        <p class="ubeer-notice" data-game-i18n="ubeerNotice">A corrida usa moedas virtuais, encerra o treino atual e coleta árvores e praças próximas.</p>
+      </div>
+      <div class="ubeer-footer"><button class="route-action" type="button" data-close data-ubeer-action="close" data-game-i18n="gameClose">Fechar</button><button class="route-action primary" type="button" data-ubeer-action="request-ride" data-game-i18n="ubeerRequest">Solicitar corrida</button></div>
+    </div><section class="explanation ubeer-explanation" hidden><div><h2 id="ubeer-explanation-title" tabindex="-1"></h2><p id="ubeer-explanation-copy"></p></div><button class="close-button" type="button" data-ubeer-explanation-close data-game-i18n="gameClose">Fechar</button></section></div>
+  </dialog>
   <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><div class="info-content"><h2 id="info-title"></h2><p id="info-copy"></p><a id="info-app-link" class="store-link" href="https://play.google.com/store/apps/dev?id=8208406317084698304" target="_blank" rel="noopener noreferrer" hidden>https://play.google.com/store/apps/dev?id=8208406317084698304</a><button class="close-button" type="button" data-close data-i18n="close">Fechar</button></div></dialog>
 </body>
 </html>

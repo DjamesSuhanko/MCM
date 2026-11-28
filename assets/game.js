@@ -1,9 +1,25 @@
 /* Game-screen scaffold for the manual. Reference application assets remain untouched. */
 const gameText = {
   'pt-BR': {
+    ubeerSubtitle: "Sua carona pela cidade musical",
+    ubeerDeparture: "PARTIDA · sua posição atual",
+    ubeerDepartureStreet: "R das Giestas",
+    ubeerWhere: "Para onde vamos?",
+    ubeerDestinationPlaceholder: "Endereço",
+    ubeerDestinationStreet: "Ubeer: nome da rua de destino",
+    ubeerDestinationNumber: "Ubeer: número do destino",
+    ubeerEstimate: "Estimar corrida",
+    ubeerRide: "Ubeer • passeio",
+    ubeerPrice: "$1 por quadra",
+    ubeerBalance: "Saldo: $0",
+    ubeerNotice: "A corrida usa moedas virtuais, encerra o treino atual e coleta árvores e praças próximas.",
+    ubeerRequest: "Solicitar corrida",
+    ubeerMapExplanation: "Você pode digitar o endereço e número ou selecionar o destino no mapa, da mesma forma que é feito na rota de origem/destino.\n\nO custo é de 1 dinheiro por quadra, mas há uma estratégia para não pagar:\nSe colocar assets de árvores em suas conquistas quadra após quadra entre um trajeto, da próxima vez que passar por esse trajeto, a coleta será automática se estiver usando Ubeer. Cada árvore acumula até 3 dinheiros e cada praça acumula até 15 dinheiros. Dá pra andar de Ubeer de graça!\n\nAs notas serão tocadas no modo simulador, porém não gera ganhos.",
+    ubeerRequestExplanation: "Quando um destino for escolhido, o valor da corrida aparecerá. Se aceitar a corrida, então o carro buscará o músico e o conduzirá até seu destino.\n\nSe desistir da corrida, basta clicar em Fechar.\n\nDica: No subterrâneo o Ubeer traz outra surpresa.",
+
     routeMapExplanation: "Se você digitar um endereço, uma lista de possibilidades se abrirá enquanto digita. As ruas normalmente são abreviadas com R sem a utilização de \".\" (ponto). Para avenida, use \"Av\", para Marechal use \"Mal\" etc.\n\nComo não é uma boa ideia colocar um destino muito longo, a melhor opção pode ser selecionar uma região no mapa. Ao clicar em \"Selecionar origem no mapa\", você poderá arrastar o mapa para achar uma região de interesse. Segure sobre o local desejado e aparecerá um ponto vermelho, então confirme na caixa aberta na tela.\n\nSó é permitido 1 conquista por quadra, exceto seja uma conquista evolutiva, como casa de aluguel (que evolui para prédio), loja musical (que evolui para shopping musical), árvores (que evolui para praça) etc.\n\nEsse recurso serve tanto para origem quanto para destino.\n\nA rota só é alterada ao confirmar no botão do canto inferior direito.",
     gameFollowExplanation: "Para seguir o músico, o alvo deve estar marcado. Se estiver desabilitado, o músico não será seguido. Esse recurso é utilizado para recentralizar o mapa, para quando se está navegando pelo mapa para ver as conquistas ou para procurar um endereço.",
-    gameScoreExplanation: "A área da partitura é a que o músico deve tocar em seu instrumento. As notas serão reconhecidas e o músico andará pelo mapa, conforme as notas evoluem. A nota tocada corretamente fica verde, para orientar o músico em que posição ele está na partitura reconhecida pelo app Corrida Musical.\n\nA partitura pode ser tocada em qualquer velocidade, o importante é acertar a nota. Se o instrumento estiver desafinado ou a embocadura, ou a posição dos dedos no violino estiverem fora da região de frequência da nota, a nota poderá não ser reconhecida, pois a tolerância não é alta demais.\n\nRepare também que ao lado da rua, sobre a partitura, estará dizendo qual é a tonalidade da rua. Isso é importante porque Fá sustenido menor tem elevação na escala, podendo ser terceira, sexta e sétima. Então, não suponha que está tocando Lá Maior quando ver a armadura de clave com 3 sustenidos!",
+    gameScoreExplanation: "A área da partitura é a que o músico deve tocar em seu instrumento. As notas serão reconhecidas e o músico andará pelo mapa, conforme as notas evoluem. A nota tocada corretamente fica verde, para orientar o músico em que posição ele está na partitura reconhecida pelo app Corrida Musical.\n\nA partitura pode ser tocada em qualquer velocidade, o importante é acertar a nota. Se o instrumento estiver desafinado ou a embocadura, ou a posição dos dedos no violino estiverem fora da região de frequência da nota, a nota poderá não ser reconhecida, pois a tolerância não é alta demais.\n\nRepare também que ao lado da rua, sobre a partitura, estará dizendo qual é a tonalidade da rua. Isso é importante porque Fá sustenido menor tem elevação na escala, podendo ser terceira, sexta e sétima. Então, não suponha que está tocando Lá Maior quando ver a armadura de clave com 3 sustenidos!\n\nSe alguma nota estiver alta demais para você tocar ou se não souber qual é a nota, toque na tela do celular para pular para a próxima nota. Porém, as notas executadas pelo simulador não serão contabilizadas nos ganhos!",
     gameNotesExplanation: "Quando chegar a um destino, você pode optar por inserir uma loja de instrumentos musicais. Assim, você poderá fazer upgrade do seu instrumento e passar a ganhar por caminhar nas ruas. Cada evolução lhe permitirá ganhar mais dinheiro.",
     gameWalletExplanation: "Essa caixa mostrará sempre seu saldo atual, ganhos e custos. Fique de olho para não esgotar seus recursos!",
     gameTimeExplanation: "Essa janela mostra o tempo decorrido da origem até o destino. Não se afobe, siga seu ritmo.",
@@ -46,9 +62,25 @@ const gameText = {
     feedback:'Botão acionado:'
   },
   en: {
+    ubeerSubtitle: "Your ride through the musical city",
+    ubeerDeparture: "DEPARTURE · your current position",
+    ubeerDepartureStreet: "R das Giestas",
+    ubeerWhere: "Where are we going?",
+    ubeerDestinationPlaceholder: "Address",
+    ubeerDestinationStreet: "Ubeer: destination street name",
+    ubeerDestinationNumber: "Ubeer: destination street number",
+    ubeerEstimate: "Estimate ride",
+    ubeerRide: "Ubeer • ride",
+    ubeerPrice: "$1 per block",
+    ubeerBalance: "Balance: $0",
+    ubeerNotice: "The ride uses virtual coins, ends the current training session and collects nearby trees and squares.",
+    ubeerRequest: "Request ride",
+    ubeerMapExplanation: "You can enter the address and street number or select the destination on the map, just as you do for the starting point/destination route.\n\nThe cost is 1 coin per block, but there is a strategy to avoid paying:\nIf you place tree assets in your achievements block after block along a route, the next time you travel that route, collection will be automatic if you are using Ubeer. Each tree stores up to 3 coins and each square stores up to 15 coins. You can ride Ubeer for free!\n\nThe notes will be played in simulator mode, but they do not generate earnings.",
+    ubeerRequestExplanation: "Once a destination has been chosen, the ride price will appear. If you accept the ride, the car will pick up the musician and take them to their destination.\n\nIf you change your mind about the ride, simply tap Close.\n\nTip: Underground, Ubeer has another surprise.",
+
     routeMapExplanation: "If you type an address, a list of possibilities appears as you type. Street names are usually abbreviated with R without a \".\" (period). For avenida (avenue), use \"Av\"; for Marechal (Marshal), use \"Mal\", and so on.\n\nSince choosing a destination that is too far away is not a good idea, selecting an area on the map may be the best option. When you tap \"Select starting point on the map\", you can drag the map to find an area of interest. Press and hold the desired location and a red point will appear; then confirm in the box that opens on the screen.\n\nOnly 1 achievement is allowed per block, except for upgradable achievements, such as a rental house (which becomes an apartment building), an instrument store (which becomes a music shopping mall), trees (which become a square), etc.\n\nThis feature works for both the starting point and the destination.\n\nThe route only changes when you confirm with the button in the bottom-right corner.",
     gameFollowExplanation: "To follow the musician, the target must be selected. When it is disabled, the musician will not be followed. Use this feature to recenter the map after exploring it to view achievements or look for an address.",
-    gameScoreExplanation: "The score area shows what the musician should play on their instrument. Notes are recognized and the musician walks across the map as the notes progress. A correctly played note turns green to show the musician their position in the score recognized by Corrida Musical.\n\nYou can play the score at any speed; what matters is playing the right note. If the instrument is out of tune, or if the embouchure or finger position on the violin puts the sound outside the note’s frequency range, the note may not be recognized, because the tolerance is not overly broad.\n\nAlso notice that the street’s key is shown next to the street name above the score. This matters because F-sharp minor has raised scale degrees, which may be the third, sixth and seventh. So do not assume you are playing A major when you see a key signature with 3 sharps!",
+    gameScoreExplanation: "The score area shows what the musician should play on their instrument. Notes are recognized and the musician walks across the map as the notes progress. A correctly played note turns green to show the musician their position in the score recognized by Corrida Musical.\n\nYou can play the score at any speed; what matters is playing the right note. If the instrument is out of tune, or if the embouchure or finger position on the violin puts the sound outside the note’s frequency range, the note may not be recognized, because the tolerance is not overly broad.\n\nAlso notice that the street’s key is shown next to the street name above the score. This matters because F-sharp minor has raised scale degrees, which may be the third, sixth and seventh. So do not assume you are playing A major when you see a key signature with 3 sharps!\n\nIf a note is too high for you to play or you do not know which note it is, tap your phone’s screen to skip to the next note. However, notes played by the simulator do not count toward your earnings!",
     gameNotesExplanation: "When you reach a destination, you can choose to add an instrument store. You can then upgrade your instrument and start earning money by walking along the streets. Each upgrade lets you earn more money.",
     gameWalletExplanation: "This box always shows your current balance, earnings and costs. Keep an eye on it so you do not run out of resources!",
     gameTimeExplanation: "This window shows the time elapsed from the starting point to the destination. Do not rush; go at your own pace.",
@@ -91,9 +123,25 @@ const gameText = {
     feedback:'Button selected:'
   },
   es: {
+    ubeerSubtitle: "Tu viaje por la ciudad musical",
+    ubeerDeparture: "SALIDA · tu posición actual",
+    ubeerDepartureStreet: "R das Giestas",
+    ubeerWhere: "¿Adónde vamos?",
+    ubeerDestinationPlaceholder: "Dirección",
+    ubeerDestinationStreet: "Ubeer: nombre de la calle de destino",
+    ubeerDestinationNumber: "Ubeer: número del destino",
+    ubeerEstimate: "Estimar viaje",
+    ubeerRide: "Ubeer • paseo",
+    ubeerPrice: "$1 por manzana",
+    ubeerBalance: "Saldo: $0",
+    ubeerNotice: "El viaje utiliza monedas virtuales, termina el entrenamiento actual y recoge árboles y plazas cercanos.",
+    ubeerRequest: "Solicitar viaje",
+    ubeerMapExplanation: "Puedes escribir la dirección y el número o seleccionar el destino en el mapa, de la misma forma que en la ruta de origen/destino.\n\nEl coste es de 1 moneda por manzana, pero hay una estrategia para no pagar:\nSi colocas elementos de árboles en tus logros manzana tras manzana a lo largo de un trayecto, la próxima vez que pases por él, la recogida será automática si estás usando Ubeer. Cada árbol acumula hasta 3 monedas y cada plaza hasta 15 monedas. ¡Puedes viajar en Ubeer gratis!\n\nLas notas se tocarán en modo simulador, pero no generarán ingresos.",
+    ubeerRequestExplanation: "Cuando hayas elegido un destino, aparecerá el precio del viaje. Si aceptas el viaje, el coche recogerá al músico y lo llevará hasta su destino.\n\nSi decides no hacer el viaje, basta con pulsar Cerrar.\n\nConsejo: En el subterráneo, Ubeer trae otra sorpresa.",
+
     routeMapExplanation: "Si escribes una dirección, aparecerá una lista de posibilidades mientras escribes. Las calles suelen abreviarse con R sin usar \".\" (punto). Para avenida, usa \"Av\"; para Marechal (Mariscal), usa \"Mal\", etc.\n\nComo no es buena idea elegir un destino demasiado lejano, la mejor opción puede ser seleccionar una zona en el mapa. Al pulsar \"Seleccionar origen en el mapa\", podrás arrastrar el mapa para encontrar una zona de interés. Mantén pulsado el lugar deseado y aparecerá un punto rojo; después confirma en el cuadro que se abre en pantalla.\n\nSolo se permite 1 logro por manzana, salvo que sea un logro que pueda evolucionar, como una casa de alquiler (que se convierte en un edificio), una tienda de instrumentos (que se convierte en un centro comercial musical), árboles (que se convierten en una plaza), etc.\n\nEsta función sirve tanto para el origen como para el destino.\n\nLa ruta solo cambia al confirmar con el botón de la esquina inferior derecha.",
     gameFollowExplanation: "Para seguir al músico, la diana debe estar marcada. Si está desactivada, no se seguirá al músico. Esta función sirve para volver a centrar el mapa después de explorarlo para ver los logros o buscar una dirección.",
-    gameScoreExplanation: "El área de la partitura muestra lo que el músico debe tocar con su instrumento. Las notas se reconocerán y el músico caminará por el mapa a medida que avancen. La nota tocada correctamente se vuelve verde para indicar al músico en qué posición está dentro de la partitura reconocida por Corrida Musical.\n\nLa partitura se puede tocar a cualquier velocidad; lo importante es acertar la nota. Si el instrumento está desafinado, o si la embocadura o la posición de los dedos en el violín quedan fuera del rango de frecuencia de la nota, es posible que no se reconozca, porque la tolerancia no es demasiado amplia.\n\nObserva también que, junto al nombre de la calle, encima de la partitura, se indica la tonalidad de la calle. Esto es importante porque Fa sostenido menor tiene grados elevados en la escala, que pueden ser la tercera, la sexta y la séptima. Por eso, ¡no supongas que estás tocando La mayor cuando veas una armadura de clave con 3 sostenidos!",
+    gameScoreExplanation: "El área de la partitura muestra lo que el músico debe tocar con su instrumento. Las notas se reconocerán y el músico caminará por el mapa a medida que avancen. La nota tocada correctamente se vuelve verde para indicar al músico en qué posición está dentro de la partitura reconocida por Corrida Musical.\n\nLa partitura se puede tocar a cualquier velocidad; lo importante es acertar la nota. Si el instrumento está desafinado, o si la embocadura o la posición de los dedos en el violín quedan fuera del rango de frecuencia de la nota, es posible que no se reconozca, porque la tolerancia no es demasiado amplia.\n\nObserva también que, junto al nombre de la calle, encima de la partitura, se indica la tonalidad de la calle. Esto es importante porque Fa sostenido menor tiene grados elevados en la escala, que pueden ser la tercera, la sexta y la séptima. Por eso, ¡no supongas que estás tocando La mayor cuando veas una armadura de clave con 3 sostenidos!\n\nSi alguna nota es demasiado aguda para que puedas tocarla o no sabes qué nota es, toca la pantalla del móvil para pasar a la siguiente nota. Sin embargo, ¡las notas ejecutadas por el simulador no se contabilizarán en los ingresos!",
     gameNotesExplanation: "Al llegar a un destino, puedes optar por añadir una tienda de instrumentos musicales. Así podrás mejorar tu instrumento y empezar a ganar dinero al caminar por las calles. Cada mejora te permitirá ganar más dinero.",
     gameWalletExplanation: "Este cuadro siempre mostrará tu saldo actual, ingresos y costes. ¡Vigílalo para no agotar tus recursos!",
     gameTimeExplanation: "Esta ventana muestra el tiempo transcurrido desde el origen hasta el destino. No te apresures; sigue tu ritmo.",
@@ -143,6 +191,9 @@ const gameLayer = document.querySelector('.game-map-layer');
 const feedback = document.querySelector('#game-feedback');
 const follow = document.querySelector('.game-follow');
 const routeDialog = document.querySelector('#route-dialog');
+const ubeerDialog = document.querySelector('#ubeer-dialog');
+let ubeerExplanationKey = null;
+let ubeerExplanationTitleKey = null;
 const routeStreets = ['R das Giestas','R das Baunilhas','R das Balsâmicas','R Pitinga','Av das Harmonias','Alameda dos Acordes'];
 let routeMessageKey = null;
 let gameExplanationKey = null;
@@ -174,6 +225,10 @@ function renderGameText() {
   if (routeExplanationTitleKey) {
     document.querySelector('#route-explanation-title').textContent = t[routeExplanationTitleKey];
     document.querySelector('#route-explanation-copy').textContent = t.routeMapExplanation;
+  }
+  if (ubeerExplanationKey) {
+    document.querySelector('#ubeer-explanation-title').textContent = t[ubeerExplanationTitleKey];
+    document.querySelector('#ubeer-explanation-copy').textContent = t[ubeerExplanationKey];
   }
   if (routeMessageKey) document.querySelector('#route-status').textContent = t[routeMessageKey];
   if (lastAction) feedback.textContent = `${t.feedback} ${t[actionKeys[lastAction]]}`;
@@ -234,6 +289,12 @@ game.addEventListener('click', event => {
   // Reuse manual windows that already exist; return to the game when they close.
   if (action === 'library') document.querySelector('#library-dialog').showModal();
   if (action === 'settings') document.querySelector('#instrument-dialog').showModal();
+  if (action === 'ubeer') {
+    document.querySelector('#ubeer-suggestions').hidden = true;
+    document.querySelector('#ubeer-search-status').hidden = true;
+    updateUbeerEstimate();
+    ubeerDialog.showModal();
+  }
 });
 gameMap.addEventListener('pointerdown', event => {
   if (event.target.closest('button') || !event.isPrimary || event.button !== 0) return;
@@ -362,3 +423,66 @@ function hideRouteExplanation() {
 }
 document.querySelector('[data-route-explanation-close]').addEventListener('click', hideRouteExplanation);
 routeDialog.addEventListener('close', hideRouteExplanation);
+
+function showUbeerExplanation(key, titleKey) {
+  ubeerExplanationKey = key;
+  ubeerExplanationTitleKey = titleKey;
+  ubeerDialog.classList.add('has-ubeer-explanation');
+  document.querySelector('.ubeer-explanation').hidden = false;
+  renderGameText();
+  document.querySelector('.ubeer-explanation>div').scrollTop = 0;
+  document.querySelector('#ubeer-explanation-title').focus({preventScroll:true});
+}
+function hideUbeerExplanation() {
+  ubeerExplanationKey = null;
+  ubeerExplanationTitleKey = null;
+  ubeerDialog.classList.remove('has-ubeer-explanation');
+  document.querySelector('.ubeer-explanation').hidden = true;
+}
+function updateUbeerEstimate() {
+  const street = document.querySelector('#ubeer-destination-street').value.trim();
+  const number = Number(document.querySelector('#ubeer-destination-number').value);
+  document.querySelector('#ubeer-estimate').disabled = !(street.length > 0 && Number.isInteger(number) && number >= 1 && number <= 999999);
+}
+document.querySelector('[data-ubeer-explanation-close]').addEventListener('click', hideUbeerExplanation);
+ubeerDialog.addEventListener('close', hideUbeerExplanation);
+ubeerDialog.addEventListener('click', event => {
+  const button = event.target.closest('[data-ubeer-action]');
+  if (!button) return;
+  const action = button.dataset.ubeerAction;
+  document.dispatchEvent(new CustomEvent('mcm:ubeer-action', {detail:{
+    action,
+    street:document.querySelector('#ubeer-destination-street').value.trim(),
+    number:Number(document.querySelector('#ubeer-destination-number').value)
+  }}));
+  if (action === 'destination-map') showUbeerExplanation('ubeerMapExplanation', 'routeDestinationMap');
+  if (action === 'request-ride') showUbeerExplanation('ubeerRequestExplanation', 'ubeerRequest');
+  if (action === 'estimate') showUbeerExplanation('ubeerRequestExplanation', 'ubeerEstimate');
+});
+document.querySelector('#ubeer-destination-street').addEventListener('input', event => {
+  const input = event.target;
+  const query = normalizeStreet(input.value);
+  const list = document.querySelector('#ubeer-suggestions');
+  const status = document.querySelector('#ubeer-search-status');
+  const matches = query.length >= 2 ? routeStreets.filter(street => normalizeStreet(street).includes(query)) : [];
+  list.replaceChildren(...matches.map(street => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    const name = document.createElement('strong'); name.textContent = street;
+    const reference = document.createElement('small'); reference.textContent = currentText().routeReference;
+    button.append(name, reference);
+    button.addEventListener('click', () => {
+      input.value = street; list.hidden = true; status.hidden = true;
+      document.querySelector('#ubeer-destination-number').focus();
+      updateUbeerEstimate();
+      document.dispatchEvent(new CustomEvent('mcm:ubeer-action', {detail:{action:'select-street',street}}));
+    });
+    return button;
+  }));
+  list.hidden = matches.length === 0;
+  status.hidden = false;
+  status.textContent = currentText()[query.length < 2 ? 'routeMinQuery' : matches.length ? 'routeChooseStreet' : 'routeNoResults'];
+  updateUbeerEstimate();
+});
+document.querySelector('#ubeer-destination-number').addEventListener('input', updateUbeerEstimate);
+updateUbeerEstimate();

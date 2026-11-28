@@ -167,3 +167,64 @@
   .route-explanation h2{font-size:1.4rem;margin-bottom:15px}
   #route-explanation-copy{line-height:1.75}
 }
+
+/* Ubeer mirrors the reference dialog, with instructional actions only. */
+#ubeer-dialog{width:min(480px,calc(100% - 28px));height:min(660px,calc(100svh - 28px));padding:0;border:1px solid #be9a52;border-radius:23px;background:linear-gradient(155deg,#294751,#182630);color:white;overflow:hidden}
+.ubeer-stage{display:grid;grid-template-columns:minmax(0,1fr);height:100%;min-height:0}
+.ubeer-window{display:flex;flex-direction:column;height:100%;min-height:0;padding:16px 14px 14px;gap:16px}
+.ubeer-header{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.ubeer-header .book-icon{width:54px;height:54px;flex-shrink:0;margin:0}
+.ubeer-header .book-icon img{width:36px;height:36px}
+.ubeer-header>div:last-child{min-width:0}
+.ubeer-header h2{font-size:1.85rem;line-height:1.2;margin:0}
+.ubeer-header p{font-size:.88rem;line-height:1.5;color:#cdd9da;margin:7px 0 0}
+.ubeer-header .gold-divider{margin:9px 0 0}
+.ubeer-scroll{flex:1;min-height:0;overflow-y:auto;padding-right:4px;overscroll-behavior:contain;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:#718a90 #243c45}
+.ubeer-trip-card{position:relative;padding:15px 14px 15px 39px;border:1px solid #45606a;border-radius:15px;background:#314b54}
+.ubeer-trip-card::before{content:'';position:absolute;left:18px;top:25px;height:76px;width:2px;background:#788e92}
+.ubeer-departure,.ubeer-destination{position:relative}
+.ubeer-departure::before,.ubeer-destination::before{content:'';position:absolute;left:-27px;top:3px;width:13px;height:13px;background:#a7e2bc;border:2px solid #182630;border-radius:50%}
+.ubeer-destination::before{background:#e9ca83;border-radius:3px}
+.ubeer-departure p{font-size:.82rem;line-height:1.5;font-weight:700;color:#a7e2bc;margin:0 0 8px}
+.ubeer-departure strong{display:block;font-size:1rem;line-height:1.4;color:white}
+.ubeer-destination{margin-top:18px}
+.ubeer-destination h3{font-size:1.05rem;line-height:1.3;margin:0 0 10px;color:#f4f1e9}
+.ubeer-destination input{font:inherit;font-size:.94rem;color:#f4f1e9;background:#182e38;border:1px solid #65716a;border-radius:9px;padding:11px 12px;min-height:44px;width:100%;max-width:100%;min-width:0}
+.ubeer-destination input::placeholder{color:#cdd9da;opacity:1}
+.ubeer-number-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:8px;margin:10px 0}
+.ubeer-number-row .route-action{font-size:.88rem;padding:8px}
+.ubeer-destination>.route-action{width:100%;font-size:.94rem}
+.ubeer-estimate-card{background:#314b54;border:1px solid #45606a;border-radius:16px;padding:14px;margin-top:14px}
+.ubeer-service{display:flex;align-items:center;gap:14px}
+.ubeer-car-frame{display:grid;place-items:center;flex-shrink:0;width:76px;height:76px;background:#182e38;border:1px solid #45606a;border-radius:14px}
+.ubeer-car-frame img{width:65px;height:65px;object-fit:contain}
+.ubeer-service h3{font-size:1rem;line-height:1.4;margin:0 0 6px;color:white}
+.ubeer-service p{font-size:1.6rem;font-weight:700;line-height:1.3;color:#e9ca83;margin:0}
+.ubeer-balance{border-top:1px solid #45606a;padding-top:12px;margin:13px 0 0;color:#a7e2bc;font-size:.94rem;font-weight:700}
+.ubeer-notice{font-size:.88rem;line-height:1.6;color:#cdd9da;margin:14px 0 0}
+.ubeer-footer{display:grid;grid-template-columns:2fr 3fr;gap:9px;flex-shrink:0}
+#ubeer-dialog.has-ubeer-explanation{width:min(1000px,calc(100% - 28px));max-width:none}
+.has-ubeer-explanation .ubeer-stage{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ubeer-explanation{padding:24px;gap:18px;min-height:0;overflow:hidden}
+.ubeer-explanation[hidden]{display:none}
+.ubeer-explanation>div{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:9px}
+.ubeer-explanation h2{font-size:1.6rem;line-height:1.3;margin:0 0 20px}
+#ubeer-explanation-copy{white-space:pre-line;font-size:1rem;line-height:1.85;color:#516268;margin:0}
+.ubeer-explanation>.close-button{flex-shrink:0}
+@media(max-width:650px){
+  #ubeer-dialog{width:calc(100% - 20px);max-width:none;height:min(690px,calc(100svh - 20px))}
+  .ubeer-window{padding:14px 12px;gap:14px}
+  .ubeer-header .book-icon{width:48px;height:48px}
+  .ubeer-header .book-icon img{width:32px;height:32px}
+  .ubeer-header h2{font-size:1.6rem}
+  .ubeer-trip-card{padding-left:34px;padding-right:12px}
+  .ubeer-trip-card::before{left:15px}
+  .ubeer-departure::before,.ubeer-destination::before{left:-25px}
+  #ubeer-dialog.has-ubeer-explanation{width:calc(100% - 20px);height:min(890px,calc(100svh - 20px))}
+  .has-ubeer-explanation .ubeer-stage{display:flex;flex-direction:column}
+  .has-ubeer-explanation .ubeer-window{flex:0 0 52%;height:auto;min-height:0}
+  .has-ubeer-explanation .ubeer-explanation{flex:1 1 48%;padding:20px;gap:14px}
+  .ubeer-explanation h2{font-size:1.4rem;margin-bottom:15px}
+  #ubeer-explanation-copy{line-height:1.75}
+}
+.route-explanation,.ubeer-explanation{color:#294751}

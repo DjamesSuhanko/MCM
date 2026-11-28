@@ -48,3 +48,7 @@ O músico e os ícones foram copiados dos assets do aplicativo. A partitura usa 
 Os controles da janela Rota emitem `mcm:route-action`, com a ação e os valores dos campos, para a implementação das próximas etapas.
 
 Seguir o músico usa quadrado verde e alvo dourado no estado ativo. Arrastar o mapa desativa o acompanhamento, com quadrado branco e alvo verde; o botão recentraliza e reativa o acompanhamento.
+
+## Ubeer
+
+O botão Ubeer abre uma reprodução de `UbeerDialog.qml`, com endereço e número, sugestões locais, estimativa, cartão do veículo e os botões Fechar e Solicitar corrida. Selecionar destino no mapa e Solicitar corrida abrem as explicações nos três idiomas. Estimar corrida fica disponível após preencher o destino e o número e mostra a orientação sobre a estimativa. Não são calculadas viagens nem cobradas moedas. Os controles emitem `mcm:ubeer-action` para as próximas etapas do manual.
