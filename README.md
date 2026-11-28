@@ -52,3 +52,11 @@ Seguir o músico usa quadrado verde e alvo dourado no estado ativo. Arrastar o m
 ## Ubeer
 
 O botão Ubeer abre uma reprodução de `UbeerDialog.qml`, com endereço e número, sugestões locais, estimativa, cartão do veículo e os botões Fechar e Solicitar corrida. Selecionar destino no mapa e Solicitar corrida abrem as explicações nos três idiomas. Estimar corrida fica disponível após preencher o destino e o número e mostra a orientação sobre a estimativa. Não são calculadas viagens nem cobradas moedas. Os controles emitem `mcm:ubeer-action` para as próximas etapas do manual.
+
+## Minhas Propriedades
+
+O botão abre a janela inspirada em `PropertiesDialog.qml`, com a explicação branca já visível e navegação entre 16 itens: seis básicos do catálogo de referência e os dez estabelecimentos da Loja Musical. Nome, descrição, imagem, preço e informações financeiras acompanham o item. Os textos estão nos três idiomas.
+
+Os dados são um retrato local do catálogo e dos manifestos dos pacotes consultados para criar o manual. Não há propriedades nem oportunidades adquiridas nesta simulação, por isso a construção fica indisponível; Vender e Limpar histórico apenas mostram as respectivas janelas instrutivas. Os controles emitem `mcm:property-action`.
+
+As 16 imagens em `assets/properties/` foram convertidas para WebP, com resolução máxima de 640 × 640 e transparência preservada. O conjunto passou de 28.899.369 para 1.146.722 bytes (redução de 96%). Os arquivos originais não foram alterados.

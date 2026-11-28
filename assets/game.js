@@ -1,6 +1,31 @@
 /* Game-screen scaffold for the manual. Reference application assets remain untouched. */
 const gameText = {
   'pt-BR': {
+    propertySubtitle: "Construa e gerencie suas conquistas",
+    propertyCatalogItem: "ITEM DO CATÁLOGO",
+    propertyFinancial: "Informações financeiras",
+    propertyConstruction: "Construção",
+    propertyBalance: "Seu saldo",
+    propertyBalanceValue: "0 dinheiros",
+    propertyLocation: "Endereço e oportunidades",
+    propertyOpportunities: "Oportunidades de construção",
+    propertyOpportunityHint: "Cada rodada concluída permite uma construção ou uma evolução. Evoluções podem ser feitas em propriedades já existentes, sem precisar chegar novamente ao endereço.",
+    propertyFinishRoute: "Conclua um percurso para obter uma oportunidade de construção.",
+    propertyNoOpportunity: "Sem oportunidade de construção neste endereço",
+    propertyUndergroundOnly: "Disponível somente no subterrâneo",
+    propertySurfaceOnly: "Disponível somente na superfície",
+    propertyBuild: "Construir propriedade",
+    propertyBuy: "Comprar",
+    propertySell: "Vender propriedade",
+    propertyClearHistory: "Limpar histórico de propriedades",
+    propertyPrevious: "Anterior",
+    propertyNext: "Próximo",
+    propertyClearTitle: "Limpar propriedades?",
+    propertyClearText: "Apagar todos os elementos conquistados e as inserções pendentes? O nome do jogador será mantido.",
+    propertyClear: "Limpar",
+    propertyNoSales: "Nenhuma propriedade disponível para venda.",
+    propertyExplanation: "Aqui estarão disponíveis os itens para suas conquistas. Quando casas de apresentação ou outros itens forem comprados na loja da tela inicial (com dinheiro de verdade em benefício do desenvolvedor) e forem baixados, eles aparecerão aqui nessa lista também.\n\nNessa tela estão dispostos todos os itens disponíveis no momento em que o Manual do Corrida Musical foi desenvolvido. Navegue pelos botões e confira o conteúdo.\n\nDica: Para saber as partituras disponíveis por casa de apresentação, use o botão de Info da tela da loja, onde você adquiriu (ou adquirirá) seu pacote.",
+
     ubeerSubtitle: "Sua carona pela cidade musical",
     ubeerDeparture: "PARTIDA · sua posição atual",
     ubeerDepartureStreet: "R das Giestas",
@@ -62,6 +87,31 @@ const gameText = {
     feedback:'Botão acionado:'
   },
   en: {
+    propertySubtitle: "Build and manage your achievements",
+    propertyCatalogItem: "CATALOG ITEM",
+    propertyFinancial: "Financial information",
+    propertyConstruction: "Construction",
+    propertyBalance: "Your balance",
+    propertyBalanceValue: "0 coins",
+    propertyLocation: "Address and opportunities",
+    propertyOpportunities: "Construction opportunities",
+    propertyOpportunityHint: "Each completed round allows one construction or upgrade. You can upgrade existing properties without having to reach that address again.",
+    propertyFinishRoute: "Complete a route to earn a construction opportunity.",
+    propertyNoOpportunity: "No construction opportunity at this address",
+    propertyUndergroundOnly: "Available only underground",
+    propertySurfaceOnly: "Available only on the surface",
+    propertyBuild: "Build property",
+    propertyBuy: "Buy",
+    propertySell: "Sell property",
+    propertyClearHistory: "Clear property history",
+    propertyPrevious: "Previous",
+    propertyNext: "Next",
+    propertyClearTitle: "Clear properties?",
+    propertyClearText: "Delete all earned items and pending placements? The player name will be kept.",
+    propertyClear: "Clear",
+    propertyNoSales: "No properties available for sale.",
+    propertyExplanation: "The items for your achievements will be available here. When performance venues or other items are purchased in the home screen store (with real money to support the developer) and downloaded, they will also appear in this list.\n\nThis screen includes all items available when the Corrida Musical Manual was developed. Use the buttons to browse and explore the content.\n\nTip: To find out which scores are available for each performance venue, use the Info button in the store where you purchased (or will purchase) your pack.",
+
     ubeerSubtitle: "Your ride through the musical city",
     ubeerDeparture: "DEPARTURE · your current position",
     ubeerDepartureStreet: "R das Giestas",
@@ -123,6 +173,31 @@ const gameText = {
     feedback:'Button selected:'
   },
   es: {
+    propertySubtitle: "Construye y gestiona tus logros",
+    propertyCatalogItem: "ELEMENTO DEL CATÁLOGO",
+    propertyFinancial: "Información financiera",
+    propertyConstruction: "Construcción",
+    propertyBalance: "Tu saldo",
+    propertyBalanceValue: "0 monedas",
+    propertyLocation: "Dirección y oportunidades",
+    propertyOpportunities: "Oportunidades de construcción",
+    propertyOpportunityHint: "Cada ronda completada permite una construcción o una mejora. Puedes mejorar propiedades existentes sin tener que llegar de nuevo a esa dirección.",
+    propertyFinishRoute: "Completa una ruta para obtener una oportunidad de construcción.",
+    propertyNoOpportunity: "No hay oportunidad de construcción en esta dirección",
+    propertyUndergroundOnly: "Disponible solo en el subterráneo",
+    propertySurfaceOnly: "Disponible solo en la superficie",
+    propertyBuild: "Construir propiedad",
+    propertyBuy: "Comprar",
+    propertySell: "Vender propiedad",
+    propertyClearHistory: "Borrar historial de propiedades",
+    propertyPrevious: "Anterior",
+    propertyNext: "Siguiente",
+    propertyClearTitle: "¿Borrar propiedades?",
+    propertyClearText: "¿Borrar todos los elementos conquistados y las inserciones pendientes? Se conservará el nombre del jugador.",
+    propertyClear: "Borrar",
+    propertyNoSales: "No hay propiedades disponibles para vender.",
+    propertyExplanation: "Aquí estarán disponibles los elementos para tus logros. Cuando compres salas de presentaciones u otros elementos en la tienda de la pantalla de inicio (con dinero real para apoyar al desarrollador) y los descargues, también aparecerán en esta lista.\n\nEsta pantalla incluye todos los elementos disponibles cuando se desarrolló el Manual de Corrida Musical. Usa los botones para navegar y conocer el contenido.\n\nConsejo: Para saber qué partituras están disponibles en cada sala de presentaciones, usa el botón Info de la tienda donde compraste (o comprarás) tu paquete.",
+
     ubeerSubtitle: "Tu viaje por la ciudad musical",
     ubeerDeparture: "SALIDA · tu posición actual",
     ubeerDepartureStreet: "R das Giestas",
@@ -192,6 +267,11 @@ const feedback = document.querySelector('#game-feedback');
 const follow = document.querySelector('.game-follow');
 const routeDialog = document.querySelector('#route-dialog');
 const ubeerDialog = document.querySelector('#ubeer-dialog');
+const propertiesDialog = document.querySelector('#properties-dialog');
+const propertyCatalog = JSON.parse(document.querySelector('#property-catalog-data').textContent);
+const propertyNotice = document.querySelector('#property-notice-dialog');
+let propertyIndex = 0;
+let propertyNoticeKind = null;
 let ubeerExplanationKey = null;
 let ubeerExplanationTitleKey = null;
 const routeStreets = ['R das Giestas','R das Baunilhas','R das Balsâmicas','R Pitinga','Av das Harmonias','Alameda dos Acordes'];
@@ -231,6 +311,8 @@ function renderGameText() {
     document.querySelector('#ubeer-explanation-copy').textContent = t[ubeerExplanationKey];
   }
   if (routeMessageKey) document.querySelector('#route-status').textContent = t[routeMessageKey];
+  renderProperties();
+  if (propertyNoticeKind) renderPropertyNotice();
   if (lastAction) feedback.textContent = `${t.feedback} ${t[actionKeys[lastAction]]}`;
 }
 function updateMap() {
@@ -289,6 +371,13 @@ game.addEventListener('click', event => {
   // Reuse manual windows that already exist; return to the game when they close.
   if (action === 'library') document.querySelector('#library-dialog').showModal();
   if (action === 'settings') document.querySelector('#instrument-dialog').showModal();
+  if (action === 'properties') {
+    propertiesDialog.classList.add('has-properties-explanation');
+    document.querySelector('.properties-explanation').hidden = false;
+    renderProperties();
+    document.querySelector('.properties-explanation>div').scrollTop = 0;
+    propertiesDialog.showModal();
+  }
   if (action === 'ubeer') {
     document.querySelector('#ubeer-suggestions').hidden = true;
     document.querySelector('#ubeer-search-status').hidden = true;
@@ -486,3 +575,58 @@ document.querySelector('#ubeer-destination-street').addEventListener('input', ev
 });
 document.querySelector('#ubeer-destination-number').addEventListener('input', updateUbeerEstimate);
 updateUbeerEstimate();
+
+function renderProperties() {
+  const t = currentText();
+  const item = propertyCatalog[propertyIndex];
+  const copy = item.translations[document.documentElement.lang] || item.translations['pt-BR'];
+  document.querySelector('#property-name').textContent = copy.name;
+  document.querySelector('#property-description').textContent = copy.description;
+  const image = document.querySelector('#property-image');
+  if (image.getAttribute('src') !== item.image) image.src = item.image;
+  image.alt = copy.name;
+  document.querySelector('#property-purchase-image').setAttribute('aria-label', `${t.propertyBuy} ${copy.name}`);
+  document.querySelector('#property-economics').replaceChildren(...copy.economics.map(row => {
+    const entry = document.createElement('div'); entry.className = 'property-financial-row';
+    const label = document.createElement('dt'); label.textContent = row.label;
+    const value = document.createElement('dd'); value.textContent = `$${row.value}${row.suffix ? ' ' + row.suffix : ''}`;
+    entry.append(label, value); return entry;
+  }));
+  document.querySelector('#property-price').textContent = `$${item.price}`;
+  const notice = document.querySelector('#property-feature-notice');
+  notice.textContent = copy.notice; notice.hidden = !copy.notice;
+  document.querySelector('#property-restriction').textContent = item.environment === 'underground' ? t.propertyUndergroundOnly : t.propertyNoOpportunity;
+  document.querySelector('#property-counter').textContent = `${propertyIndex + 1} / ${propertyCatalog.length}`;
+  document.querySelector('#property-previous').disabled = propertyIndex === 0;
+  document.querySelector('#property-next').disabled = propertyIndex === propertyCatalog.length - 1;
+}
+function renderPropertyNotice() {
+  const t = currentText();
+  const clearing = propertyNoticeKind === 'clear';
+  document.querySelector('#property-notice-title').textContent = clearing ? t.propertyClearTitle : t.propertySell;
+  document.querySelector('#property-notice-copy').textContent = clearing ? t.propertyClearText : t.propertyNoSales;
+  document.querySelector('#property-clear-confirmation').hidden = !clearing;
+  document.querySelector('#property-notice-close').hidden = clearing;
+}
+propertiesDialog.addEventListener('click', event => {
+  const button = event.target.closest('[data-property-action]');
+  if (!button) return;
+  const action = button.dataset.propertyAction;
+  document.dispatchEvent(new CustomEvent('mcm:property-action', {detail:{action,itemId:propertyCatalog[propertyIndex].id}}));
+  if (action === 'previous' && propertyIndex > 0) propertyIndex -= 1;
+  if (action === 'next' && propertyIndex < propertyCatalog.length - 1) propertyIndex += 1;
+  if (action === 'previous' || action === 'next') {
+    renderProperties();
+    document.querySelector('.properties-scroll').scrollTop = 0;
+  }
+  if (action === 'sell' || action === 'clear') {
+    propertyNoticeKind = action;
+    renderPropertyNotice();
+    propertyNotice.showModal();
+  }
+});
+propertyNotice.addEventListener('close', () => { propertyNoticeKind = null; });
+document.querySelector('[data-properties-explanation-close]').addEventListener('click', () => {
+  propertiesDialog.classList.remove('has-properties-explanation');
+  document.querySelector('.properties-explanation').hidden = true;
+});
