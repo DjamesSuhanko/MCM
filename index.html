@@ -45,7 +45,33 @@
         <div class="musicool-wrap"><a class="musicool-card" href="https://play.google.com/store/apps/details?id=com.suhanko.musicool" target="_blank" rel="noopener noreferrer"><img src="{{BASE}}/assets/musicool-logo.webp" alt="Musicool" width="72" height="72"><span data-i18n="musicoolPromo">O melhor afinador é o Musicool. Grátis!</span></a></div>
       </section>
       <section class="explanation">
-        <div><p class="eyebrow" data-i18n="train">TREINAR</p><h2 data-i18n="beforeTraining">Antes de começar</h2><p class="explanation-copy" data-i18n="explanation">Ao clicar em treinar, o aplicativo solicita a afinação do instrumento para que o reconhecimento das notas sejam mais precisas. Se quiser praticidade na afinação, use o Musicool, que também é gratuito.</p><a class="store-link" href="https://play.google.com/store/apps/details?id=com.suhanko.musicool" target="_blank" rel="noopener noreferrer" data-i18n="store">Musicool na Google Play</a></div>
+        <div><p class="eyebrow" data-i18n="train">TREINAR</p><h2 data-i18n="beforeTraining">Antes de começar</h2><p class="explanation-copy" data-i18n="explanation">Ao clicar em treinar, o aplicativo solicita a afinação do instrumento para que o reconhecimento das notas sejam mais precisas. Se quiser praticidade na afinação, use o Musicool, que também é gratuito.</p><a class="store-link" href="https://play.google.com/store/apps/details?id=com.suhanko.musicool" target="_blank" rel="noopener noreferrer" data-i18n="store">Musicool na Google Play</a><p class="explanation-copy after-tuning" data-i18n="afterTuning"></p><p class="explanation-copy" data-i18n="exploreMenus"></p></div>
+        <button class="close-button" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+    </div>
+  </dialog>
+  <dialog id="reset-dialog" aria-labelledby="reset-title">
+    <div class="training-layout reset-layout">
+      <section class="tuning-panel reset-panel">
+        <div class="warning-icon" aria-hidden="true">!</div>
+        <h2 id="reset-title" data-i18n="resetTitle">Novo treino</h2>
+        <div class="gold-divider" aria-hidden="true"></div>
+        <p class="reset-warning" data-i18n="resetWarning"></p>
+        <div class="reset-actions">
+          <button class="tuning-cancel" type="button" data-close data-i18n="cancel">Cancelar</button>
+          <button class="reset-confirm" type="button" data-close data-i18n="eraseStart">Apagar e começar</button>
+        </div>
+      </section>
+      <section class="explanation reset-explanation">
+        <div>
+          <p class="eyebrow" data-i18n="new">NOVO TREINO</p>
+          <p class="explanation-copy" data-i18n-html="resetIntro"></p>
+          <p class="explanation-copy" data-i18n-html="resetConfirmation"></p>
+          <h3 data-i18n="erasedTitle">O que é apagado:</h3>
+          <ul data-i18n-list="erased"></ul>
+          <h3 data-i18n="preservedTitle">O que é preservado:</h3>
+          <ul data-i18n-list="preserved"></ul>
+        </div>
         <button class="close-button" type="button" data-close data-i18n="close">Fechar</button>
       </section>
     </div>
