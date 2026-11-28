@@ -1,5 +1,27 @@
 const translations = {
   'pt-BR': {
+    shopTitle: "Loja Musical",
+    shopIntro: "Estabelecimentos e repertórios para sua cidade musical",
+    shopUpdated: "Catálogo atualizado.",
+    shopPurchases: "Compras",
+    shopRefresh: "Atualizar",
+    shopRestore: "Restaurar",
+    shopBuy: "Comprar pacote",
+    shopDownload: "Baixar pacote",
+    shopInfo: "Informações do pacote",
+    shopAvailable: "Disponível para compra",
+    shopDownloadAvailable: "Disponível para baixar",
+    shopInstalled: "Instalado",
+    shopVersion: "Versão",
+    shopCatalog: "Catálogo de pacotes",
+    shopDetails: "Informações da Loja Musical",
+    shopNames: ["Sala de Concertos", "Salão de Festas", "Teatro", "Apresentação Privada", "Taverna", "Contos de Fada", "Forçcas Armadas", "Sala de Videogame", "Sombrero Hall", "Apófis"],
+    shopInfoText: "Informações sobre o conteúdo do pacote, incluindo nomes de partituras",
+    shopBuyText: "Ao comprar o pacote, ele se tornará disponível para download a qualquer momento que desejar.",
+    shopDownloadText: "Após baixado, o conteúdo estará disponível offline. É seu para sempre e pode ser baixado novamente, caso troque de aparelho ou algo assim.",
+    shopRefreshText: "Atualizar a lista verifica se entrou algum pacote novo ou alguma nova versão dos pacotes existentes.",
+    shopRestoreHtml: "<p>O botão <strong>Restaurar</strong> serve para recuperar o direito de baixar os pacotes pagos que o jogador já comprou anteriormente, sem precisar pagar novamente.</p>\n<p>É útil principalmente quando o jogador:</p><ul><li>Desinstala e reinstala o aplicativo.</li><li>Troca de celular.</li><li>Apaga os dados do aplicativo.</li><li>Encontra algum problema no reconhecimento de uma compra anterior.</li></ul>\n<h3>O que acontece ao pressioná-lo?</h3><ol><li>O aplicativo consulta as compras associadas à conta Google Play.</li><li>Envia as informações das compras ao servidor para validação.</li><li>Libera o download dos pacotes cuja compra foi confirmada.</li><li>Apresenta uma mensagem informando quais compras foram restauradas.</li></ol>\n<p><strong>Restaurar não baixa nem instala automaticamente os pacotes.</strong> Apenas recupera a autorização para baixá-los.</p>\n<h3>Diferença entre os dois botões</h3><table><thead><tr><th scope=\"col\">Botão</th><th scope=\"col\">Função</th></tr></thead><tbody><tr><th scope=\"row\">Atualizar</th><td>Atualiza o catálogo de pacotes, preços e disponibilidades.</td></tr><tr><th scope=\"row\">Restaurar</th><td>Recupera e revalida as compras anteriores.</td></tr></tbody></table>",
+
     shareCopy: "Compartilhe o link do Corrida Musical com os amigos.",
     appsCopy: "Conheça os outros apps de Djames Suhanko",
     instrumentTitle: "Instrumento",
@@ -75,6 +97,28 @@ const translations = {
     helpCopy:'Explore os botões para conhecer o aplicativo. Comece por TREINAR para entender a afinação antes do treino.', pending:'Esta seção do manual será apresentada em uma próxima etapa.', description:'Manual do Corrida Musical: conheça os menus e aprenda a usar o aplicativo.'
   },
   en: {
+    shopTitle: "Music Store",
+    shopIntro: "Venues and repertoire for your musical city",
+    shopUpdated: "Catalog up to date.",
+    shopPurchases: "Purchases",
+    shopRefresh: "Refresh",
+    shopRestore: "Restore",
+    shopBuy: "Buy pack",
+    shopDownload: "Download pack",
+    shopInfo: "Pack information",
+    shopAvailable: "Available to purchase",
+    shopDownloadAvailable: "Available to download",
+    shopInstalled: "Installed",
+    shopVersion: "Version",
+    shopCatalog: "Pack catalog",
+    shopDetails: "Music Store information",
+    shopNames: ["Concert Hall", "Party Hall", "Theater", "Private Performance", "Tavern", "Fairy Tales", "Armed Forces", "Video Game Room", "Sombrero Hall", "Apophis"],
+    shopInfoText: "Information about the pack’s content, including score titles",
+    shopBuyText: "Once you buy the pack, it will be available to download whenever you want.",
+    shopDownloadText: "Once downloaded, the content will be available offline. It is yours forever and can be downloaded again if you switch devices or need it for another reason.",
+    shopRefreshText: "Refreshing the list checks whether a new pack or a new version of an existing pack has been added.",
+    shopRestoreHtml: "<p>The <strong>Restore</strong> button recovers the right to download paid packs the player has already purchased, without paying again.</p>\n<p>It is especially useful when the player:</p><ul><li>Uninstalls and reinstalls the app.</li><li>Switches phones.</li><li>Clears the app’s data.</li><li>Has a problem with a previous purchase not being recognized.</li></ul>\n<h3>What happens when you press it?</h3><ol><li>The app checks the purchases associated with the Google Play account.</li><li>It sends the purchase information to the server for validation.</li><li>It enables downloads for packs whose purchases have been confirmed.</li><li>It displays a message showing which purchases were restored.</li></ol>\n<p><strong>Restore does not automatically download or install packs.</strong> It only recovers permission to download them.</p>\n<h3>The difference between the two buttons</h3><table><thead><tr><th scope=\"col\">Button</th><th scope=\"col\">Function</th></tr></thead><tbody><tr><th scope=\"row\">Refresh</th><td>Updates the pack catalog, prices and availability.</td></tr><tr><th scope=\"row\">Restore</th><td>Recovers and revalidates previous purchases.</td></tr></tbody></table>",
+
     shareCopy: "Share the Corrida Musical link with your friends.",
     appsCopy: "Discover the other apps by Djames Suhanko",
     instrumentTitle: "Instrument",
@@ -150,6 +194,28 @@ const translations = {
     helpCopy:'Explore the buttons to learn about the app. Start with TRAIN to understand tuning before your practice session.', pending:'This section of the manual will be introduced in a later stage.', description:'Corrida Musical Manual: explore the menus and learn how to use the app.'
   },
   es: {
+    shopTitle: "Tienda Musical",
+    shopIntro: "Establecimientos y repertorios para tu ciudad musical",
+    shopUpdated: "Catálogo actualizado.",
+    shopPurchases: "Compras",
+    shopRefresh: "Actualizar",
+    shopRestore: "Restaurar",
+    shopBuy: "Comprar paquete",
+    shopDownload: "Descargar paquete",
+    shopInfo: "Información del paquete",
+    shopAvailable: "Disponible para comprar",
+    shopDownloadAvailable: "Disponible para descargar",
+    shopInstalled: "Instalado",
+    shopVersion: "Versión",
+    shopCatalog: "Catálogo de paquetes",
+    shopDetails: "Información de la Tienda Musical",
+    shopNames: ["Sala de Conciertos", "Salón de Fiestas", "Teatro", "Presentación Privada", "Taberna", "Cuentos de Hadas", "Fuerzas Armadas", "Sala de Videojuegos", "Sombrero Hall", "Apofis"],
+    shopInfoText: "Información sobre el contenido del paquete, incluidos los nombres de las partituras",
+    shopBuyText: "Al comprar el paquete, estará disponible para descargar cuando quieras.",
+    shopDownloadText: "Una vez descargado, el contenido estará disponible sin conexión. Es tuyo para siempre y puedes volver a descargarlo si cambias de dispositivo o lo necesitas por otro motivo.",
+    shopRefreshText: "Actualizar la lista comprueba si se ha añadido algún paquete nuevo o una nueva versión de los paquetes existentes.",
+    shopRestoreHtml: "<p>El botón <strong>Restaurar</strong> permite recuperar el derecho a descargar los paquetes de pago que el jugador ya compró, sin tener que pagar de nuevo.</p>\n<p>Es especialmente útil cuando el jugador:</p><ul><li>Desinstala y reinstala la aplicación.</li><li>Cambia de móvil.</li><li>Borra los datos de la aplicación.</li><li>Tiene problemas con el reconocimiento de una compra anterior.</li></ul>\n<h3>¿Qué ocurre al pulsarlo?</h3><ol><li>La aplicación consulta las compras asociadas a la cuenta de Google Play.</li><li>Envía la información de las compras al servidor para su validación.</li><li>Habilita la descarga de los paquetes cuya compra se haya confirmado.</li><li>Muestra un mensaje indicando qué compras se han restaurado.</li></ol>\n<p><strong>Restaurar no descarga ni instala los paquetes automáticamente.</strong> Solo recupera la autorización para descargarlos.</p>\n<h3>Diferencia entre los dos botones</h3><table><thead><tr><th scope=\"col\">Botón</th><th scope=\"col\">Función</th></tr></thead><tbody><tr><th scope=\"row\">Actualizar</th><td>Actualiza el catálogo de paquetes, los precios y la disponibilidad.</td></tr><tr><th scope=\"row\">Restaurar</th><td>Recupera y vuelve a validar las compras anteriores.</td></tr></tbody></table>",
+
     shareCopy: "Comparte el enlace de Corrida Musical con tus amigos.",
     appsCopy: "Conoce las otras apps de Djames Suhanko",
     instrumentTitle: "Instrumento",
@@ -231,6 +297,10 @@ const info = document.querySelector('#info-dialog');
 const reset = document.querySelector('#reset-dialog');
 const tutorial = document.querySelector('#tutorial-dialog');
 const library = document.querySelector('#library-dialog');
+const shopDialog = document.querySelector('#shop-dialog');
+const shopOwned = new Set();
+const shopDownloaded = new Set();
+let shopMessage = null;
 const instrumentDialog = document.querySelector('#instrument-dialog');
 const instrumentChoice = document.querySelector('#instrument-choice');
 // Profile values match InstrumentProfiles.cpp in the reference app.
@@ -303,6 +373,46 @@ function renderInstrument() {
   document.querySelector('#instrument-sounding').textContent = `${noteName(profile.low + profile.transpose)}–${noteName(profile.high + profile.transpose)}`;
   document.querySelector('#instrument-range').textContent = `${frequency(profile.low + profile.transpose)}–${frequency(profile.high + profile.transpose)} Hz · A4 = 440 Hz`;
 }
+function renderShop() {
+  const t = translations[activeLanguage];
+  document.querySelectorAll('.shop-package').forEach((card, index) => {
+    const name = t.shopNames[index];
+    const owned = shopOwned.has(index);
+    const downloaded = shopDownloaded.has(index);
+    card.querySelector('h3').textContent = name;
+    card.querySelector('.shop-package-image').alt = name;
+    const status = card.querySelector('.shop-package-status');
+    status.textContent = downloaded ? t.shopInstalled : owned ? t.shopDownloadAvailable : t.shopAvailable;
+    status.classList.toggle('is-owned', owned);
+    const action = card.querySelector('[data-shop-action="acquire"]');
+    action.setAttribute('aria-label', `${owned ? t.shopDownload : t.shopBuy}: ${name}`);
+    action.title = `${owned ? t.shopDownload : t.shopBuy}: ${name}`;
+    const icon = action.querySelector('img');
+    icon.src = owned ? icon.dataset.downloadSrc : icon.dataset.cartSrc;
+    const info = card.querySelector('[data-shop-action="info"]');
+    info.setAttribute('aria-label', `${t.shopInfo}: ${name}`);
+    info.title = `${t.shopInfo}: ${name}`;
+  });
+  if (!shopMessage) return;
+  const { type, index } = shopMessage;
+  const heading = document.querySelector('#shop-explanation-title');
+  const copy = document.querySelector('#shop-explanation-copy');
+  heading.textContent = type === 'restore' ? t.shopRestore : type === 'refresh' ? t.shopRefresh : t.shopNames[index];
+  if (type === 'restore') copy.innerHTML = t.shopRestoreHtml;
+  else {
+    const paragraph = document.createElement('p');
+    paragraph.textContent = {info:t.shopInfoText, buy:t.shopBuyText, download:t.shopDownloadText, refresh:t.shopRefreshText}[type];
+    copy.replaceChildren(paragraph);
+  }
+}
+function showShopMessage(type, index) {
+  shopMessage = { type, index };
+  shopDialog.classList.add('has-explanation');
+  document.querySelector('.shop-explanation').hidden = false;
+  renderShop();
+  document.querySelector('.shop-explanation>div').scrollTop = 0;
+  document.querySelector('#shop-explanation-title').focus({preventScroll:true});
+}
 function setLanguage(code) {
   activeLanguage = Object.hasOwn(translations, code) ? code : 'pt-BR';
   const t = translations[activeLanguage];
@@ -319,6 +429,7 @@ function setLanguage(code) {
   [...language.options].forEach((option, index) => { option.textContent = t.languages[index]; });
   renderTutorial(t);
   renderInstrument();
+  renderShop();
   renderTour();
   language.value = activeLanguage;
   updateInfo();
@@ -334,6 +445,13 @@ document.querySelectorAll('[data-action]').forEach(button => button.addEventList
   else if (button.dataset.action === 'tutorial') tutorial.showModal();
   else if (button.dataset.action === 'library') library.showModal();
   else if (button.dataset.action === 'settings') instrumentDialog.showModal();
+  else if (button.dataset.action === 'shop') {
+    shopMessage = null;
+    shopDialog.classList.remove('has-explanation');
+    document.querySelector('.shop-explanation').hidden = true;
+    renderShop();
+    shopDialog.showModal();
+  }
   else if (button.dataset.action === 'tour') { tourIndex = 0; renderTour(); tour.showModal(); }
   else { infoAction = button.dataset.action; updateInfo(); info.showModal(); }
 }));
@@ -358,4 +476,16 @@ document.querySelector('#command-decrease').addEventListener('click', () => setC
 document.querySelector('#command-increase').addEventListener('click', () => setCommandDuration(Number(commandDuration.value) + 250));
 document.querySelector('#audio-diagnostic').addEventListener('change', event => {
   document.querySelector('#audio-diagnostic-details').hidden = !event.target.checked;
+});
+
+// Local manual interactions only: no billing, account access or pack downloads.
+shopDialog.addEventListener('click', event => {
+  const button = event.target.closest('[data-shop-action]');
+  if (!button) return;
+  const action = button.dataset.shopAction;
+  if (action === 'refresh' || action === 'restore') { showShopMessage(action); return; }
+  const index = Number(button.closest('.shop-package').dataset.packageIndex);
+  if (action === 'info') showShopMessage('info', index);
+  else if (shopOwned.has(index)) { shopDownloaded.add(index); showShopMessage('download', index); }
+  else { shopOwned.add(index); showShopMessage('buy', index); }
 });
