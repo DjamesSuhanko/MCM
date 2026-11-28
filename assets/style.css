@@ -3,3 +3,26 @@
 .tuning-cancel{width:100%;border:1px solid var(--gold);background:#294751;color:white;padding:13px;border-radius:13px;font-weight:700;margin-bottom:16px}.tuning-cancel:hover{background:#3b5963}
 
 .after-tuning{margin-top:24px}.reset-layout{align-items:stretch}.reset-panel{justify-content:center;gap:0;padding:34px 25px}.warning-icon{display:grid;place-items:center;width:64px;height:64px;border:1px solid #bc727e;background:#683b46;color:#f7d9cc;border-radius:50%;font-size:2.6rem;font-weight:700;margin-bottom:20px}.reset-panel .reset-warning{border:1px solid var(--gold);border-radius:15px;padding:17px 18px;max-width:none;text-align:left;line-height:1.7;font-size:1.05rem;background:#ffffff0b;margin:26px 0 32px}.reset-actions{display:grid;grid-template-columns:.8fr 1.2fr;gap:12px;width:100%}.reset-actions .tuning-cancel{margin:0}.reset-confirm{border:1px solid #bc727e;background:#683b46;color:#ffe9e2;border-radius:13px;font-weight:700;padding:13px 12px}.reset-confirm:hover{background:#7b4652}.reset-explanation{padding:32px;gap:24px}.reset-explanation .explanation-copy{font-size:1rem;line-height:1.7;margin-bottom:18px}.reset-explanation h3{font-size:1.05rem;margin:27px 0 12px}.reset-explanation ul{padding-left:21px;margin:0;color:#516268;font-size:1rem;line-height:1.65}.reset-explanation li+li{margin-top:6px}.reset-explanation strong{color:var(--ink)}@media(max-width:650px){.reset-panel{padding:27px 20px}.reset-panel .reset-warning{margin:20px 0 25px}.reset-explanation{padding:28px 25px}.reset-actions{grid-template-columns:1fr 1.4fr;gap:9px}.reset-actions button{font-size:.9rem}}
+
+/* Long manual text scrolls independently from the app illustration and close action. */
+@media(min-width:651px){
+  #training-dialog,#reset-dialog{overflow:hidden}
+  .training-layout{height:min(640px,calc(100svh - 42px))}
+  .explanation{min-height:0;overflow:hidden}
+  .explanation>div{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:12px}
+  .explanation>.close-button{flex-shrink:0}
+  .reset-panel{min-height:0;overflow-y:auto}
+}
+@media(max-width:650px){
+  #training-dialog,#reset-dialog{overflow:hidden}
+  .training-layout{display:flex;flex-direction:column;height:min(890px,calc(100svh - 28px))}
+  .training-layout>.tuning-panel{flex:0 1 auto;min-height:0;overflow-y:auto;max-height:50%;padding:18px 20px}
+  .training-layout>.explanation{flex:1 1 50%;min-height:0;overflow:hidden;padding:20px;gap:16px}
+  .explanation>div{min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:8px}
+  .explanation>.close-button{flex-shrink:0}
+  .reset-panel .warning-icon{width:44px;height:44px;font-size:1.8rem;margin-bottom:10px;flex-shrink:0}
+  .reset-panel h2{font-size:1.5rem}
+  .reset-panel .gold-divider{margin:12px 0 5px;flex-shrink:0}
+  .reset-panel .reset-warning{font-size:.9rem;line-height:1.5;margin:12px 0 16px;padding:12px;flex-shrink:0}
+  .reset-actions{flex-shrink:0}
+}
