@@ -76,6 +76,44 @@
       </section>
     </div>
   </dialog>
+  <dialog id="tutorial-dialog" aria-labelledby="tutorial-title">
+    <div class="training-layout tutorial-layout">
+      <section class="tuning-panel tutorial-panel">
+        <div class="tutorial-header">
+          <div class="book-icon" aria-hidden="true"><img src="{{BASE}}/assets/icons/library-book.svg" alt=""></div>
+          <h2 id="tutorial-title" data-i18n="howToTrain">Como treinar</h2>
+          <div class="gold-divider" aria-hidden="true"></div>
+        </div>
+        <ol class="tutorial-cards" data-tutorial-cards tabindex="0" aria-label="Passos do aplicativo" data-i18n-aria="appSteps"></ol>
+        <button class="tutorial-close" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+      <section class="explanation tutorial-explanation">
+        <div class="tutorial-copy" tabindex="0" aria-label="Tutorial completo" data-i18n-aria="fullTutorial">
+          <h2 data-i18n="howToTrain">Como treinar</h2>
+          <p class="explanation-copy" data-i18n="firstMap"></p>
+          <div data-tutorial-details></div>
+        </div>
+        <button class="close-button" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+    </div>
+  </dialog>
+  <dialog id="tour-dialog" aria-labelledby="tour-white-title">
+    <div class="training-layout tour-layout">
+      <section class="tuning-panel tour-panel">
+        <div class="tour-progress-row"><span id="tour-counter"></span><progress id="tour-progress" value="1" max="40" data-i18n-aria="tourProgress" aria-label="Progresso das mensagens do Tour"></progress></div>
+        <div class="tour-message" tabindex="0" aria-label="Mensagem do Tour" data-i18n-aria="tourMessage"><div aria-live="polite" aria-atomic="true"><h2 id="tour-message-title"></h2><p id="tour-message-text"></p></div></div>
+        <div class="tour-actions">
+          <button id="tour-previous" type="button" data-i18n="tourPrevious">Anterior</button>
+          <button type="button" data-close data-i18n="tourExit">Sair</button>
+          <button id="tour-next" type="button" class="tour-next" data-i18n="tourNext">Próximo</button>
+        </div>
+      </section>
+      <section class="explanation tour-explanation">
+        <div><h2 id="tour-white-title" data-i18n="tourTitle">Tour</h2><p class="explanation-copy" data-i18n="tourExplanation"></p></div>
+        <button class="close-button" type="button" data-close data-i18n="close">Fechar</button>
+      </section>
+    </div>
+  </dialog>
   <dialog id="info-dialog" class="info-dialog" aria-labelledby="info-title"><div class="info-content"><h2 id="info-title"></h2><p id="info-copy"></p><button class="close-button" type="button" data-close data-i18n="close">Fechar</button></div></dialog>
 </body>
 </html>
