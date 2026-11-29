@@ -55,8 +55,10 @@ O botão Ubeer abre uma reprodução de `UbeerDialog.qml`, com endereço e núme
 
 ## Minhas Propriedades
 
-O botão abre a janela inspirada em `PropertiesDialog.qml`, com a explicação branca já visível e navegação entre 16 itens: seis básicos do catálogo de referência e os dez estabelecimentos da Loja Musical. Nome, descrição, imagem, preço e informações financeiras acompanham o item. Os textos estão nos três idiomas.
+O botão abre a janela inspirada em `PropertiesDialog.qml`, com a explicação branca já visível e navegação entre 17 itens: seis básicos do catálogo de referência e onze casas de apresentação, incluindo Cartoon Hall. Nome, descrição, imagem, preço e informações financeiras acompanham o item. Os textos estão nos três idiomas.
 
 Os dados são um retrato local do catálogo e dos manifestos dos pacotes consultados para criar o manual. Não há propriedades nem oportunidades adquiridas nesta simulação, por isso a construção fica indisponível; Vender e Limpar histórico apenas mostram as respectivas janelas instrutivas. Os controles emitem `mcm:property-action`.
 
-As 16 imagens em `assets/properties/` foram convertidas para WebP, com resolução máxima de 640 × 640 e transparência preservada. O conjunto passou de 28.899.369 para 1.146.722 bytes (redução de 96%). Os arquivos originais não foram alterados.
+O conjunto inicial de 16 imagens em `assets/properties/` foi convertido para WebP, com resolução máxima de 640 × 640 e transparência preservada. O conjunto passou de 28.899.369 para 1.146.722 bytes (redução de 96%). Os arquivos originais não foram alterados.
+
+Cartoon Hall foi adicionado ao catálogo com imagem WebP otimizada de 81,118 para 61,398 bytes, preservando a transparência. A imagem original foi mantida intacta.
